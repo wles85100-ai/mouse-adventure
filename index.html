@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.4-new-mole-tutorial-20261129"><title>鼠除大作戰 V4.4｜新地鼠登場教學版</title>
+<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.5-level-goals-20261129"><title>鼠除大作戰 V4.5｜每關目標提示版</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -30,7 +30,7 @@
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.shop-card img{height:90px}.shop-card h3{font-size:14px}.shop-card small{min-height:30px;font-size:10px}.shop-panel{padding:13px 7px}.home-hero{font-size:40px}}
 
 /* V4.4 animated in-game tutorial — existing mole PNGs, no new art required. */
-.tutorial-layer{z-index:12;background:linear-gradient(145deg,#26184bd9,#6f3c68bb);}
+.mission-layer{z-index:13;background:linear-gradient(145deg,#182449db,#3d5b68be)}.mission-panel{width:min(620px,97%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(160deg,#fffbea,#ffe7bb);border:5px solid #fff5d4;border-radius:27px;box-shadow:0 12px 0 #b87746,0 18px 37px #3e273da0;padding:clamp(13px,3vw,29px)}.mission-title{font-weight:1000;color:#97522f;font-size:clamp(22px,4.5vw,40px);margin:5px 0}.mission-world{font-size:clamp(14px,2vw,20px);font-weight:900;color:#99623a}.mission-icon{font-size:clamp(36px,8vw,70px);margin:7px}.mission-target{font-size:clamp(19px,3.7vw,31px);font-weight:1000;color:#b04e32;background:#fff2cb;border:3px solid #f2c773;border-radius:17px;padding:12px;margin:8px auto;max-width:450px}.mission-explain{font-size:clamp(14px,2vw,19px);color:#80563a;font-weight:800;line-height:1.6;margin:8px auto 15px;max-width:490px}.tutorial-layer{z-index:12;background:linear-gradient(145deg,#26184bd9,#6f3c68bb);}
 .tutorial-panel{width:min(690px,98%);max-height:100%;overflow-y:auto;position:relative;background:linear-gradient(155deg,#fff9e8,#ffe6cf 64%,#ffdcf1);border:5px solid #fff6d7;border-radius:28px;box-shadow:0 14px 0 #ad6884,0 22px 45px #2610299c;text-align:center;padding:clamp(12px,2vw,24px)}
 .tutorial-kicker{font-weight:1000;color:#bd6392;letter-spacing:1px;font-size:14px}
 .tutorial-panel h2{color:#9e5178;margin:3px 0}
@@ -57,7 +57,7 @@
 <main class="shell" id="shell" aria-label="鼠除大作戰遊戲"><canvas id="game" width="960" height="660" aria-label="打地鼠遊戲畫面"></canvas>
 <div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button class="pill" id="pause" aria-label="暫停">Ⅱ</button></div>
 <div class="toast" id="toast"></div><div class="buffs" id="buffs" aria-live="polite"></div>
-<section class="overlay show" id="home"><div class="panel"><div class="home-hero">🌟🐹✨</div><h1>鼠除大作戰</h1><p class="sub">魔法星星槌 · 六大世界 · 30個關卡 · 神祕寶箱</p><p class="note" style="margin:2px 0 5px;font-weight:900;color:#a04d2e">目前版本：V4.4｜新地鼠教學動畫・六大世界・魔法槌商店（2026-11-29）</p><p>敲地鼠拿分數！黃金地鼠 <b>+5</b>、炸彈地鼠 <b>-3</b>、愛心地鼠 <b>+3秒</b><br>連續敲中可獲得 Combo 加成，20 連擊進入 FEVER！<br>🎁 寶箱有隨機獎勵｜🌈 彩虹地鼠很稀有｜💣 爆炸只扣 3 分</p><div class="buttons"><button class="btn" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn secondary" id="endless">♾️ 無盡模式</button><button class="btn home-shop-btn" id="openShop">🛍️ 魔法槌商店</button></div><p class="note">手機觸控與滑鼠都可以遊玩 · 敲擊有音效 · 支援裝置才會震動</p><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><div class="buttons"><button class="btn secondary" id="openGuide">📖 地鼠教學圖鑑</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div></div></section>
+<section class="overlay show" id="home"><div class="panel"><div class="home-hero">🌟🐹✨</div><h1>鼠除大作戰</h1><p class="sub">魔法星星槌 · 六大世界 · 30個關卡 · 神祕寶箱</p><p class="note" style="margin:2px 0 5px;font-weight:900;color:#a04d2e">目前版本：V4.5｜每關目標提示・新地鼠教學・六大世界・魔法槌商店（2026-11-29）</p><p>敲地鼠拿分數！黃金地鼠 <b>+5</b>、炸彈地鼠 <b>-3</b>、愛心地鼠 <b>+3秒</b><br>連續敲中可獲得 Combo 加成，20 連擊進入 FEVER！<br>🎁 寶箱有隨機獎勵｜🌈 彩虹地鼠很稀有｜💣 爆炸只扣 3 分</p><div class="buttons"><button class="btn" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn secondary" id="endless">♾️ 無盡模式</button><button class="btn home-shop-btn" id="openShop">🛍️ 魔法槌商店</button></div><p class="note">手機觸控與滑鼠都可以遊玩 · 敲擊有音效 · 支援裝置才會震動</p><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><div class="buttons"><button class="btn secondary" id="openGuide">📖 地鼠教學圖鑑</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div></div></section>
 <section class="overlay" id="shop"><div class="panel shop-panel"><h2>🛍️ 魔法槌商店</h2><p class="shop-lead">收集可愛槌子，購買後永久解鎖！全是外觀造型，不影響分數。</p><div class="shop-wallet" id="shopWallet">🪙 0 金幣</div><div class="shop-grid" id="shopGrid"></div><p class="note">購買及裝備紀錄會儲存在目前瀏覽器；清除網站資料可能使紀錄消失。</p><div class="buttons"><button class="btn secondary" id="shopBack">🏠 返回首頁</button></div></div></section>
 <section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button data-diff="easy" class="selected">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back>↩ 回首頁</button></div></div></section>
 <section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
@@ -69,7 +69,17 @@
 <div class="tutorial-actions"><button class="btn green" id="tutorialNext">▶ 開始挑戰</button><button class="btn secondary" id="tutorialReplay">↻ 重播示範</button></div>
 <div class="tutorial-progress" id="tutorialProgress">教學不會消耗遊戲時間</div>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V4.4 新地鼠教學動畫版 · 八種地鼠・30關 · GitHub Pages</div>
+<section class="overlay mission-layer" id="missionBrief" aria-label="本關過關目標" aria-live="polite"><div class="mission-panel">
+<div class="tutorial-kicker">🎯 挑戰開始前</div>
+<div class="mission-title" id="briefTitle">第 1 關｜過關目標</div>
+<div class="mission-world" id="briefWorld"></div>
+<div class="mission-icon" id="briefIcon" aria-hidden="true">⭐</div>
+<div class="mission-target" id="briefTarget"></div>
+<p class="mission-explain" id="briefExplain"></p>
+<div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
+<p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
+</div></section>
+</main><div class="footer">鼠除大作戰 · V4.5 每關目標提示版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
@@ -231,11 +241,11 @@ function ellipse(x,y,rx,ry,color){ctx.beginPath();ctx.ellipse(x,y,Math.max(.1,rx
 function star(x,y,r,color,angle=0){ctx.beginPath();for(let i=0;i<10;i++){let a=angle-Math.PI/2+i*Math.PI/5,rr=i%2?r*.48:r;let xx=x+rr*Math.cos(a),yy=y+rr*Math.sin(a);if(!i)ctx.moveTo(xx,yy);else ctx.lineTo(xx,yy)}ctx.closePath();ctx.fillStyle=color;ctx.fill()}
 function line(x1,y1,x2,y2,color,w){ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.stroke()}
 function label(s,x,y,size=24,color='white',outline='#86512b'){ctx.font=`1000 ${size}px 'Trebuchet MS','Microsoft JhengHei',sans-serif`;ctx.textAlign='center';ctx.lineJoin='round';ctx.lineWidth=Math.max(3,size/5);ctx.strokeStyle=outline;ctx.strokeText(s,x,y);ctx.fillStyle=color;ctx.fillText(s,x,y)}
-function setScreen(id){['home','levels','result','paused','shop','tutorial'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing'}
+function setScreen(id){['home','levels','result','paused','shop','tutorial','missionBrief'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing'}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
 function setupMap(){const map=$('levelMap');map.innerHTML='';for(let i=1;i<=30;i++){let b=document.createElement('button'),locked=i>progress.unlocked,best=progress.stars[i]||0;b.innerHTML=(locked?'🔒':i)+`<small>${locked?'未解鎖':'★'.repeat(best)+'☆'.repeat(3-best)}</small>`;b.className=(locked?'locked ':'')+(i===progress.unlocked?'current':'');b.disabled=locked;b.onclick=()=>start(i,'level');map.append(b)}$('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜每5關更換背景`}
 function openLevels(){setupMap();setScreen('levels')}
-function levelMission(){if(mode==='endless')return {type:'endless',target:0,desc:'無盡挑戰'};if(level%10===0)return {type:'boss',target:level===30?9:6,desc:'擊敗國王地鼠'};if(level%5===0)return {type:'combo',target:Math.min(8+Math.floor(level/2),19),desc:'達成最高連擊'};if(level%5===3)return {type:'gold',target:2+Math.floor(level/10),desc:'擊中黃金地鼠'};return {type:'score',target:14+level*3,desc:'達成目標分數'}}
+function levelMission(n=level,m=mode){if(m==='endless')return {type:'endless',target:0,desc:'無盡挑戰'};if(n%10===0)return {type:'boss',target:n===30?9:6,desc:'擊敗國王地鼠'};if(n%5===0)return {type:'combo',target:Math.min(8+Math.floor(n/2),19),desc:'達成最高連擊'};if(n%5===3)return {type:'gold',target:2+Math.floor(n/10),desc:'擊中黃金地鼠'};return {type:'score',target:14+n*3,desc:'達成目標分數'}}
 let mission={type:'score',target:20};
 
 // V4.4 first-appearance guide. A tutorial is shown once per type in level mode.
@@ -267,7 +277,7 @@ function setTutorialFrame(){
 }
 function animateTutorial(){endTutorialAnimation();tutorialFrame=0;setTutorialFrame();tutorialTimer=setInterval(setTutorialFrame,165)}
 function showNextTutorial(){
- if(!tutorialQueue.length){endTutorialAnimation();tutorialCurrent=null;const req=tutorialPending;tutorialPending=null;if(req)beginRound(req.n,req.m);else setScreen('home');return}
+ if(!tutorialQueue.length){endTutorialAnimation();tutorialCurrent=null;const req=tutorialPending;tutorialPending=null;if(req)showMissionBrief(req.n,req.m);else setScreen('home');return}
  tutorialCurrent=tutorialQueue.shift();const info=INTRO_INFO[tutorialCurrent];
  $('tutorialTitle').textContent=info.name;$('tutorialKicker').textContent='✨ 新地鼠登場！';
  $('tutorialBadge').textContent=info.badge;$('tutorialDesc').textContent=info.desc;
@@ -285,7 +295,28 @@ function start(n,m='level'){
   tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=n&&!tutorialSeen[t]);
  }
  if(tutorialQueue.length){tutorialPending={n,m};showNextTutorial()}
- else beginRound(n,m);
+ else showMissionBrief(n,m);
+}
+// V4.5: Every attempt, including retry and next stage, is preceded by an accurate mission card.
+let missionPending=null;
+function showMissionBrief(n,m='level'){
+ missionPending={n,m};
+ const task=levelMission(n,m),world=themes[Math.floor((n-1)/5)%themes.length];
+ const details={
+  score:{icon:'⭐',title:`累積 ${task.target} 分`,tip:'60 秒內累積指定分數。敲中一般地鼠、黃金地鼠和其他獎勵地鼠都能加分；注意炸彈會扣 3 分。'},
+  gold:{icon:'👑',title:`敲中 ${task.target} 隻黃金地鼠`,tip:'60 秒內找到並敲中足夠的黃金地鼠。普通地鼠也能加分，但不算在黃金地鼠目標內。'},
+  combo:{icon:'🔥',title:`達成 ${task.target} Combo`,tip:'60 秒內達到指定「最高連擊」。連續敲中非炸彈地鼠，中途失誤或敲到炸彈會中斷連擊。'},
+  boss:{icon:'🏰',title:`敲中 Boss ${task.target} 次`,tip:'60 秒內累積指定的 Boss 擊中次數。留意戴皇冠的 Boss，其他地鼠不計入這項目標。'},
+  endless:{icon:'♾️',title:'無盡挑戰｜盡量刷新最高分',tip:'沒有固定過關門檻，努力累積高分與連擊，並避開炸彈地鼠。'}
+ };
+ const info=details[task.type];
+ $('briefTitle').textContent=m==='endless'?'♾️ 無盡模式｜挑戰目標':`第 ${n} 關｜過關目標`;
+ $('briefWorld').textContent=m==='endless'?'自由挑戰':`🌍 ${world.name}　｜　${{easy:'🌼 簡單',normal:'⚡ 普通',hard:'🔥 困難'}[difficulty]}`;
+ $('briefIcon').textContent=info.icon;
+ $('briefTarget').textContent=info.title;
+ $('briefExplain').textContent=info.tip;
+ $('briefBack').textContent=m==='endless'?'↩ 返回首頁':'↩ 選擇關卡';
+ setScreen('missionBrief');
 }
 function beginRound(n,m='level'){mode=m;level=n;alignHolesToWorld();mission=levelMission();goal=mission.target;score=0;combo=0;bestCombo=0;timeLeft=60;elapsed=0;spawnClock=.35;active=[];particles=[];texts=[];hammer=null;hits=0;golds=0;bossHits=0;bossGoal=mission.type==='boss'?mission.target:0;misses=0;feverTime=0;shake=0;last=0;chestSeen=0;rainbowSeen=0;freezeTime=0;doubleTime=0;gags=[];rewardFx=[];setScreen(null);updateHUD();showToast(mode==='endless'?'無盡挑戰開始！':`第 ${level} 關：${themes[Math.floor((level-1)/5)].name}｜${mission.desc}`);beep('start')}
 function missionValue(){return mission.type==='boss'?bossHits:mission.type==='combo'?bestCombo:mission.type==='gold'?golds:score}
@@ -606,7 +637,7 @@ function hammerDraw(){
 function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
 function frame(ts){if(!last)last=ts;let dt=Math.min(.05,(ts-last)/1000);last=ts;update(dt);render();requestAnimationFrame(frame)}
 canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;hitAt(x,y)});canvas.addEventListener('contextmenu',e=>e.preventDefault());
-updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
+updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
 requestAnimationFrame(frame);
 </script>
 </body>
