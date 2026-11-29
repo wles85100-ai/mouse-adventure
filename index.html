@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.5-level-goals-20261129"><title>鼠除大作戰 V4.5｜每關目標提示版</title>
+<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.6-boss-hp-progressive-goals-20261129"><title>鼠除大作戰 V4.6｜國王血量・漸進挑戰版</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -57,7 +57,7 @@
 <main class="shell" id="shell" aria-label="鼠除大作戰遊戲"><canvas id="game" width="960" height="660" aria-label="打地鼠遊戲畫面"></canvas>
 <div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button class="pill" id="pause" aria-label="暫停">Ⅱ</button></div>
 <div class="toast" id="toast"></div><div class="buffs" id="buffs" aria-live="polite"></div>
-<section class="overlay show" id="home"><div class="panel"><div class="home-hero">🌟🐹✨</div><h1>鼠除大作戰</h1><p class="sub">魔法星星槌 · 六大世界 · 30個關卡 · 神祕寶箱</p><p class="note" style="margin:2px 0 5px;font-weight:900;color:#a04d2e">目前版本：V4.5｜每關目標提示・新地鼠教學・六大世界・魔法槌商店（2026-11-29）</p><p>敲地鼠拿分數！黃金地鼠 <b>+5</b>、炸彈地鼠 <b>-3</b>、愛心地鼠 <b>+3秒</b><br>連續敲中可獲得 Combo 加成，20 連擊進入 FEVER！<br>🎁 寶箱有隨機獎勵｜🌈 彩虹地鼠很稀有｜💣 爆炸只扣 3 分</p><div class="buttons"><button class="btn" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn secondary" id="endless">♾️ 無盡模式</button><button class="btn home-shop-btn" id="openShop">🛍️ 魔法槌商店</button></div><p class="note">手機觸控與滑鼠都可以遊玩 · 敲擊有音效 · 支援裝置才會震動</p><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><div class="buttons"><button class="btn secondary" id="openGuide">📖 地鼠教學圖鑑</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div></div></section>
+<section class="overlay show" id="home"><div class="panel"><div class="home-hero">🌟🐹✨</div><h1>鼠除大作戰</h1><p class="sub">魔法星星槌 · 六大世界 · 30個關卡 · 神祕寶箱</p><p class="note" style="margin:2px 0 5px;font-weight:900;color:#a04d2e">目前版本：V4.6｜每關目標提示・新地鼠教學・六大世界・魔法槌商店（2026-11-29）</p><p>敲地鼠拿分數！黃金地鼠 <b>+5</b>、炸彈地鼠 <b>-3</b>、愛心地鼠 <b>+3秒</b><br>連續敲中可獲得 Combo 加成，20 連擊進入 FEVER！<br>🎁 寶箱有隨機獎勵｜🌈 彩虹地鼠很稀有｜💣 爆炸只扣 3 分</p><div class="buttons"><button class="btn" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn secondary" id="endless">♾️ 無盡模式</button><button class="btn home-shop-btn" id="openShop">🛍️ 魔法槌商店</button></div><p class="note">手機觸控與滑鼠都可以遊玩 · 敲擊有音效 · 支援裝置才會震動</p><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><div class="buttons"><button class="btn secondary" id="openGuide">📖 地鼠教學圖鑑</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div></div></section>
 <section class="overlay" id="shop"><div class="panel shop-panel"><h2>🛍️ 魔法槌商店</h2><p class="shop-lead">收集可愛槌子，購買後永久解鎖！全是外觀造型，不影響分數。</p><div class="shop-wallet" id="shopWallet">🪙 0 金幣</div><div class="shop-grid" id="shopGrid"></div><p class="note">購買及裝備紀錄會儲存在目前瀏覽器；清除網站資料可能使紀錄消失。</p><div class="buttons"><button class="btn secondary" id="shopBack">🏠 返回首頁</button></div></div></section>
 <section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button data-diff="easy" class="selected">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back>↩ 回首頁</button></div></div></section>
 <section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
@@ -79,7 +79,7 @@
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
 <p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V4.5 每關目標提示版 · 八種地鼠・30關 · GitHub Pages</div>
+</main><div class="footer">鼠除大作戰 · V4.6 每關目標提示版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
@@ -245,7 +245,27 @@ function setScreen(id){['home','levels','result','paused','shop','tutorial','mis
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
 function setupMap(){const map=$('levelMap');map.innerHTML='';for(let i=1;i<=30;i++){let b=document.createElement('button'),locked=i>progress.unlocked,best=progress.stars[i]||0;b.innerHTML=(locked?'🔒':i)+`<small>${locked?'未解鎖':'★'.repeat(best)+'☆'.repeat(3-best)}</small>`;b.className=(locked?'locked ':'')+(i===progress.unlocked?'current':'');b.disabled=locked;b.onclick=()=>start(i,'level');map.append(b)}$('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜每5關更換背景`}
 function openLevels(){setupMap();setScreen('levels')}
-function levelMission(n=level,m=mode){if(m==='endless')return {type:'endless',target:0,desc:'無盡挑戰'};if(n%10===0)return {type:'boss',target:n===30?9:6,desc:'擊敗國王地鼠'};if(n%5===0)return {type:'combo',target:Math.min(8+Math.floor(n/2),19),desc:'達成最高連擊'};if(n%5===3)return {type:'gold',target:2+Math.floor(n/10),desc:'擊中黃金地鼠'};return {type:'score',target:14+n*3,desc:'達成目標分數'}}
+// V4.6 — Distinct stage objectives across 30 levels, with harder targets on later worlds.
+// The difficulty selector changes BOTH the goal and Boss HP, not just mole speed.
+const LEVEL_OBJECTIVES=[
+ ['score',15],['score',22],['gold',2],['score',30],['combo',5],
+ ['score',34],['score',42],['gold',3],['score',50],['boss',1],
+ ['score',55],['combo',8],['gold',3],['score',64],['combo',10],
+ ['score',70],['score',78],['gold',4],['combo',12],['boss',2],
+ ['score',85],['combo',13],['gold',5],['score',93],['combo',15],
+ ['score',100],['gold',5],['combo',17],['score',110],['boss',3]
+];
+function bossMaxHp(){return difficulty==='hard'?5:difficulty==='normal'?4:3}
+function levelMission(n=level,m=mode){
+ if(m==='endless')return {type:'endless',target:0,desc:'無盡挑戰'};
+ const [type,base]=LEVEL_OBJECTIVES[Math.max(0,Math.min(29,n-1))];
+ const factor=difficulty==='hard'?1.3:difficulty==='normal'?1.15:1;
+ const target=type==='score'?Math.ceil(base*factor):
+              type==='combo'?base+(difficulty==='hard'?4:difficulty==='normal'?2:0):
+              type==='gold'?base+(difficulty==='hard'?2:difficulty==='normal'?1:0):base;
+ const desc={score:'達成目標分數',combo:'達成最高連擊',gold:'敲中黃金地鼠',boss:'擊敗國王地鼠'}[type];
+ return {type,target,desc};
+}
 let mission={type:'score',target:20};
 
 // V4.4 first-appearance guide. A tutorial is shown once per type in level mode.
@@ -259,7 +279,7 @@ const INTRO_INFO={
  heart:{name:'愛心地鼠',kind:'hit',badge:'💗 敲中 +3 秒',desc:'愛心地鼠是好幫手！敲中會延長倒數 3 秒，讓你有更多時間完成任務。',flash:'+3 秒'},
  chest:{name:'寶箱地鼠',kind:'hit',badge:'🎁 敲中獲得隨機驚喜',desc:'戴著金色寶箱帽的地鼠會帶來金幣、加時或魔法效果，記得敲牠開寶箱！',flash:'開箱！'},
  rainbow:{name:'彩虹幸運地鼠',kind:'hit',badge:'🌈 敲中 +12 分、+20 金幣',desc:'彩虹地鼠出現機會很少、停留時間也短。遇到牠，別錯過超棒的獎勵！',flash:'幸運！'},
- boss:{name:'國王 Boss 地鼠',kind:'hit',badge:'👑 多次敲中才能過關',desc:'Boss 要擊中好幾次才能達成關卡目標！留意目標數，別被旁邊的炸彈分心。',flash:'BONK！'}
+ boss:{name:'國王 Boss 地鼠',kind:'hit',badge:'👑 有血條！需敲 3～5 下',desc:'國王有獨立血量！簡單 3 下、普通 4 下、困難 5 下才能擊敗一隻；每次敲中會扣血，但不會立刻消失。',flash:'BONK！'}
 };
 let tutorialQueue=[],tutorialCurrent=null,tutorialTimer=null,tutorialFrame=0,tutorialPending=null;
 let tutorialSeen=load('mole_v44_tutorial_seen',{});
@@ -297,7 +317,7 @@ function start(n,m='level'){
  if(tutorialQueue.length){tutorialPending={n,m};showNextTutorial()}
  else showMissionBrief(n,m);
 }
-// V4.5: Every attempt, including retry and next stage, is preceded by an accurate mission card.
+// V4.6: Every attempt, including retry and next stage, is preceded by an accurate mission card.
 let missionPending=null;
 function showMissionBrief(n,m='level'){
  missionPending={n,m};
@@ -306,7 +326,7 @@ function showMissionBrief(n,m='level'){
   score:{icon:'⭐',title:`累積 ${task.target} 分`,tip:'60 秒內累積指定分數。敲中一般地鼠、黃金地鼠和其他獎勵地鼠都能加分；注意炸彈會扣 3 分。'},
   gold:{icon:'👑',title:`敲中 ${task.target} 隻黃金地鼠`,tip:'60 秒內找到並敲中足夠的黃金地鼠。普通地鼠也能加分，但不算在黃金地鼠目標內。'},
   combo:{icon:'🔥',title:`達成 ${task.target} Combo`,tip:'60 秒內達到指定「最高連擊」。連續敲中非炸彈地鼠，中途失誤或敲到炸彈會中斷連擊。'},
-  boss:{icon:'🏰',title:`敲中 Boss ${task.target} 次`,tip:'60 秒內累積指定的 Boss 擊中次數。留意戴皇冠的 Boss，其他地鼠不計入這項目標。'},
+  boss:{icon:'🏰',title:`擊敗 ${task.target} 隻國王地鼠`,tip:`60 秒內擊敗指定數量的國王。每隻國王有 ${bossMaxHp()} 格血量，要連敲 ${bossMaxHp()} 下才算擊敗一隻；其他地鼠不計入。`},
   endless:{icon:'♾️',title:'無盡挑戰｜盡量刷新最高分',tip:'沒有固定過關門檻，努力累積高分與連擊，並避開炸彈地鼠。'}
  };
  const info=details[task.type];
@@ -322,7 +342,7 @@ function beginRound(n,m='level'){mode=m;level=n;alignHolesToWorld();mission=leve
 function missionValue(){return mission.type==='boss'?bossHits:mission.type==='combo'?bestCombo:mission.type==='gold'?golds:score}
 function updateHUD(){$('score').textContent=score;$('coins').textContent=wallet.coins||0;$('timer').textContent=Math.ceil(timeLeft);$('combo').textContent=combo;$('objective').textContent=mode==='endless'?'最高分':`${missionValue()}/${goal}`;const buffs=[];if(freezeTime>0)buffs.push(`❄️${Math.ceil(freezeTime)}s`);if(doubleTime>0)buffs.push(`⭐×2 ${Math.ceil(doubleTime)}s`);$('buffs').textContent=buffs.join('　');$('buffs').classList.toggle('show',buffs.length>0)}
 function chooseType(){
- if(level>=INTRO_LEVELS.boss&&mission.type==='boss'&&Math.random()<.38)return'boss';
+ if(mission.type==='boss'&&bossHits<goal&&!active.some(m=>m.type==='boss'))return'boss';
  // Treasure chest appears approximately 1–2 times per normal round; rainbow is rarer.
  if((mode==='endless'||level>=INTRO_LEVELS.chest)&&elapsed>6&&(mode==='endless'||chestSeen<2)&&Math.random()<.055)return'chest';
  if((mode==='endless'||level>=INTRO_LEVELS.rainbow)&&elapsed>12&&(mode==='endless'||rainbowSeen<1)&&Math.random()<.024)return'rainbow';
@@ -335,8 +355,9 @@ function spawn(){
  const available=holes.map((_,i)=>i).filter(i=>!active.some(m=>m.i===i));if(!available.length)return;
  const i=available[Math.floor(Math.random()*available.length)],type=chooseType();
  if(type==='chest')chestSeen++;if(type==='rainbow')rainbowSeen++;
- const stay=Math.max(.43,cfg.stay*({normal:1,fast:.70,gold:.6,heart:.75,bomb:.88,boss:1.15,chest:1.2,rainbow:.72}[type]));
- active.push({i,type,age:0,stay,stage:'appear',out:.01,hit:false,seed:Math.random()*100});
+ const stay=type==='boss'?999:Math.max(.43,cfg.stay*({normal:1,fast:.70,gold:.6,heart:.75,bomb:.88,chest:1.2,rainbow:.72}[type]));
+ active.push({i,type,age:0,stay,stage:'appear',out:.01,hit:false,seed:Math.random()*100,
+   hp:type==='boss'?bossMaxHp():0,maxHp:type==='boss'?bossMaxHp():0,hitCooldown:0,hitFlash:0});
  if(type==='gold'||type==='rainbow'||type==='chest')beep('goldspawn');
 }
 function particleBurst(x,y,type='star',num=12){let colors=type==='bomb'?['#55505f','#ff6a50','#f9ca60']:type==='heart'?['#fba6d3','#ff7398','#fff5bb']:['#ffe26c','#ffffff','#ff9b51','#ffd15a'];for(let j=0;j<num;j++){let a=rnd(0,TAU),v=rnd(65,225);particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-65,life:rnd(.35,.85),max:.85,color:colors[j%colors.length],size:rnd(3,10),shape:Math.random()<.55?'star':'dot'})}}
@@ -347,11 +368,36 @@ function hitAt(x,y){
  if(phase!=='playing')return;
  hammer={x,y,t:0};let target=null;
  for(let k=active.length-1;k>=0;k--){
-   const m=active[k],p=holes[m.i];if(m.stage==='hit'||m.out<.4)continue;
+   const m=active[k],p=holes[m.i];if(m.stage==='hit'||m.out<.4||(m.type==='boss'&&m.hitCooldown>0))continue;
    const dx=(x-p.x)/83,dy=(y-(p.y-47*m.out))/100;
    if(dx*dx+dy*dy<1){target=m;break;}
  }
  if(!target){combo=0;misses++;floating('MISS',x,y,'#bcdfff',26);beep('miss');haptic(8);updateHUD();return;}
+ // V4.6 Boss: keep the same mole alive until every HP is depleted.
+ if(target.type==='boss'){
+   const p=holes[target.i];
+   target.hp=Math.max(0,target.hp-1);
+   target.hitCooldown=.24;
+   target.hitFlash=.32;
+   target.age=0;
+   shake=6;particleBurst(p.x,p.y-95,'star',13);
+   hits++;combo++;bestCombo=Math.max(bestCombo,combo);
+   score+=2*(doubleTime>0?2:1);
+   if(target.hp>0){
+     floating(`BONK! 👑 ${target.hp}/${target.maxHp}`,p.x,p.y-140,'#ffe082',27);
+   }else{
+     target.stage='hit';target.hit=true;target.age=0;
+     bossHits++; // Counts fully defeated kings, NOT individual taps.
+     floating('👑 國王擊敗！',p.x,p.y-145,'#fff19a',34);
+     particleBurst(p.x,p.y-80,'star',30);
+   }
+   beep('hit');haptic(35);
+   if(combo===5||combo===10||combo===20){
+     floating(combo===20?'FEVER!':`${combo} COMBO!`,480,160,'#ffec6b',44);
+     particleBurst(480,200,'star',32);beep('combo');if(combo===20)feverTime=7;
+   }
+   updateHUD();return;
+ }
  target.stage='hit';target.hit=true;target.age=0;
  const {type}=target,p=holes[target.i];shake=type==='bomb'?12:5;
  particleBurst(p.x,p.y-60,type,type==='bomb'?19:14);
@@ -371,8 +417,6 @@ function hitAt(x,y){
      rewardFx.push({x:p.x,y:p.y-78,t:0,kind:'chest_open'});
    }else if(type==='heart'){
      timeLeft+=3;floating('+3 秒 💗',p.x,p.y-90,'#ffb5d9');beep('gold');
-   }else if(type==='boss'){
-     bossHits++;score+=2*(doubleTime>0?2:1);floating('BONK! 👑',p.x,p.y-95,'#ffdf7b');beep('hit');
    }else{
      const mul=(combo>=20?3:combo>=10?2:combo>=5?1.5:1)*(doubleTime>0?2:1);
      const add=Math.ceil(TYPES[type].points*mul);score+=add;
@@ -397,6 +441,7 @@ function update(dt){
  const c=diffData[difficulty];
  if(!frozen){spawnClock-=dt;if(spawnClock<=0){spawn();spawnClock=rnd(...c.spawn)*Math.max(.6,1-level*.008)}}
  for(const m of active){
+   m.hitCooldown=Math.max(0,(m.hitCooldown||0)-dt);m.hitFlash=Math.max(0,(m.hitFlash||0)-dt);
    if(frozen&&m.stage!=='hit')continue;
    m.age+=dt;
    if(m.stage==='appear'){m.out=Math.min(1,m.age/.23);if(m.out>=1){m.stage='stay';m.age=0}}
@@ -634,7 +679,19 @@ function hammerDraw(){
  ctx.drawImage(img,-109,-106,218,218);
  ctx.restore();
 }
-function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
+// Visible HP above each live Boss; responsive to every individual hammer strike.
+function drawBossHp(m,p){
+ const w=116,h=14,x=p.x-w/2,y=p.y-172;
+ ctx.save();
+ ctx.fillStyle='#4a2730dc';ctx.beginPath();ctx.roundRect(x-4,y-4,w+8,h+8,9);ctx.fill();
+ ctx.fillStyle='#712c37';ctx.fillRect(x,y,w,h);
+ ctx.fillStyle=m.hitFlash>0?'#fff1a5':'#ff5f82';
+ ctx.fillRect(x,y,w*Math.max(0,m.hp)/m.maxHp,h);
+ ctx.lineWidth=2;ctx.strokeStyle='#fff1b6';ctx.strokeRect(x,y,w,h);
+ for(let j=1;j<m.maxHp;j++){ctx.beginPath();ctx.moveTo(x+w*j/m.maxHp,y);ctx.lineTo(x+w*j/m.maxHp,y+h);ctx.stroke()}
+ ctx.restore();
+}
+function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i]);if(m&&m.type==='boss'&&m.stage!=='hit')drawBossHp(m,holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
 function frame(ts){if(!last)last=ts;let dt=Math.min(.05,(ts-last)/1000);last=ts;update(dt);render();requestAnimationFrame(frame)}
 canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;hitAt(x,y)});canvas.addEventListener('contextmenu',e=>e.preventDefault());
 updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
