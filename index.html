@@ -3,7 +3,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="#f7bc74" name="theme-color"/><meta content="V5.3-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V5.3｜六世界三難度原創配樂</title>
+<meta content="#f7bc74" name="theme-color"/><meta content="V5.4-roadmap-level-select-20261129" name="game-build"/><title>鼠除大作戰 V5.4｜六界小路關卡地圖版</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -90,6 +90,44 @@
 @media(max-width:680px){#home{padding:0}#home .home-stage{border-radius:0;padding:10px 5px;justify-content:space-around}.home-characters{height:clamp(90px,21vh,180px)}.home-world-tag{top:5px;right:5px;padding:4px 6px;font-size:10px}.home-play{padding:10px 26px}.home-secondary{gap:4px}.home-secondary .btn{padding:7px 9px}.home-subtitle{margin:3px auto}.home-main{gap:6px}.home-top h1{font-size:clamp(36px,9vw,60px)}}
 @media(max-height:650px){.home-characters{height:95px}.home-top h1{font-size:38px}.home-secondary .btn{padding:5px 8px}.home-main{gap:3px}.home-play{padding:7px 25px}.home-subtitle{padding:2px 10px}}
 @media(prefers-reduced-motion:reduce){.home-stage::before,.home-mole,.home-play,.home-top h1{animation:none}}
+
+/* V5.4 roadmap-style level selection */
+#levels .panel{width:min(930px,99%)}
+.level-road-preview{max-width:860px;margin:12px auto 10px;border-radius:22px;overflow:hidden;border:4px solid #fff7d5;box-shadow:0 8px 24px #6a3f2488, inset 0 0 0 2px #d79863;background:#f8edd1}
+.level-road-preview img{display:block;width:100%;height:auto;max-height:240px;object-fit:cover}
+#levelMap.journey-map{position:relative;display:flex;flex-direction:column;gap:18px;max-width:860px;margin:12px auto 6px;padding:10px 10px 18px;align-items:stretch}
+#levelMap.journey-map::before{content:'';position:absolute;left:50%;top:6px;bottom:6px;width:12px;transform:translateX(-50%);border-radius:999px;background:repeating-linear-gradient(to bottom,#ffeab2 0 18px,#f2be76 18px 36px);box-shadow:inset 0 0 0 3px #fff7d4,0 0 0 3px #cb8f58}
+.road-world{position:relative;width:min(430px,calc(50% - 30px));min-height:196px;border-radius:24px;border:4px solid #fff6ce;box-shadow:0 8px 0 #b67644,0 12px 22px #5c36216e;overflow:hidden;isolation:isolate;padding:14px 14px 12px;display:flex;flex-direction:column;justify-content:space-between;background:#fff2d0}
+.road-world::before{content:'';position:absolute;inset:0;background-image:var(--world-bg);background-size:cover;background-position:center;filter:saturate(1.03) brightness(.98)}
+.road-world::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#3d241100,#3a220d33 52%,#2f170ea6)}
+.road-world.left{align-self:flex-start}
+.road-world.right{align-self:flex-end}
+.road-world .road-connector{position:absolute;top:50%;width:52px;height:12px;transform:translateY(-50%);background:repeating-linear-gradient(to right,#ffe6a7 0 12px,#efbb70 12px 24px);border-radius:999px;box-shadow:inset 0 0 0 2px #fff8d7,0 0 0 2px #c78852;z-index:1}
+.road-world.left .road-connector{right:-50px}
+.road-world.right .road-connector{left:-50px}
+.road-world-head,.road-world-range,.road-world-status,.road-levels{position:relative;z-index:2}
+.road-world-head{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff9de;text-shadow:0 2px 3px #3b2213}
+.road-world-title{display:flex;align-items:center;gap:8px;font-weight:1000;font-size:clamp(18px,2.2vw,28px)}
+.road-world-title b{letter-spacing:.5px}
+.road-world-range{margin:8px 0 8px;display:inline-flex;align-self:flex-start;background:#fff0cbd6;border:2px solid #ffd894;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:900;color:#8c532f;box-shadow:0 3px 0 #c98d5b}
+.road-world-status{font-size:12px;font-weight:1000;padding:6px 10px;border-radius:999px;background:#fff4d7d8;border:2px solid #ffd898;color:#8e552b;box-shadow:0 3px 0 #c58c5c;backdrop-filter:blur(2px)}
+.road-world.current-world .road-world-status{background:#fff7b8e0;color:#8a4f20}
+.road-world.complete-world .road-world-status{background:#defad7e6;color:#347141;border-color:#92d89c}
+.road-levels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.level-node{min-height:66px;border-radius:18px;border:3px solid #fff1bf;background:linear-gradient(180deg,#fffce9,#ffe8b3);box-shadow:0 4px 0 #c28954,0 6px 10px #4b291b58;color:#8d512e;font-weight:1000;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:transform .12s,filter .18s,box-shadow .18s}
+.level-node:hover{filter:brightness(1.05);transform:translateY(-2px)}
+.level-node .num{font-size:20px;line-height:1}
+.level-node small{display:block;font-size:10px;line-height:1.15}
+.level-node.current{background:linear-gradient(180deg,#fff28d,#ffbf47);box-shadow:0 4px 0 #b36b1f,0 0 0 3px #fff5b0,0 8px 14px #5f351e6a;animation:roadPulse 1.65s ease-in-out infinite}
+.level-node.cleared{background:linear-gradient(180deg,#f6ffd8,#d7f3a0)}
+.level-node.locked{filter:grayscale(.78);opacity:.52;box-shadow:0 4px 0 #8e7d67;background:linear-gradient(180deg,#f2eee4,#d9d0c8)}
+.level-node.locked:hover{transform:none;filter:grayscale(.78);cursor:not-allowed}
+.level-node.perfect::before{content:'👑';position:absolute}
+.road-level-tip{position:relative;z-index:2;margin-top:8px;font-size:12px;font-weight:900;color:#fff6de;text-shadow:0 2px 4px #412110}
+@keyframes roadPulse{50%{transform:translateY(-1px) scale(1.03)}}
+@media(max-width:860px){.road-world{width:min(520px,calc(100% - 18px))}.road-world.left,.road-world.right{align-self:center}.road-world .road-connector{display:none}#levelMap.journey-map::before{left:16px;transform:none;width:8px;opacity:.35}.road-levels{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:560px){.level-road-preview{margin:8px auto}.road-world{min-height:172px;padding:10px 10px 9px;border-radius:20px}.road-world-title{font-size:18px}.road-world-status{font-size:11px;padding:4px 8px}.road-levels{grid-template-columns:repeat(3,minmax(0,1fr))}.level-node{min-height:58px;border-radius:15px}.level-node .num{font-size:18px}.level-node small{font-size:9px}#levels .panel{padding:12px 8px}}
+
 </style>
 <style>
 /* V4.9: art-direct homepage based on the provided reference, rather than game backgrounds */
@@ -225,7 +263,7 @@
 <button class="btn green" hidden="" id="revealClose">收下收藏 ✨</button>
 </div>
 </section>
-<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button class="selected" data-diff="easy">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back="">↩ 回首頁</button></div></div></section>
+<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button class="selected" data-diff="easy">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="level-road-preview"><img alt="六界闖關地圖預覽" src="assets/ui/level_select_preview.png?v=54"></div><div class="map journey-map" id="levelMap"></div><p class="note">沿著小路挑戰六大世界！完成關卡可解鎖下一關，進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back="">↩ 回首頁</button></div></div></section>
 <section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><p class="note" id="recordNotice"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
 <section class="overlay" id="paused"><div class="panel"><h2>⏸ 遊戲暫停</h2><p>魔法星星槌準備好了嗎？</p><div class="buttons"><button class="btn green" id="resume">▶ 繼續遊戲</button><button class="btn secondary" id="quit">🏠 返回首頁</button></div></div></section>
 <section aria-label="新地鼠登場教學" aria-live="polite" class="overlay tutorial-layer" id="tutorial"><div class="tutorial-panel">
@@ -320,6 +358,14 @@ const themes=[
  {name:'沙漠古國',sky:['#fca6ce','#ffdaaa'],grass:'#a8d98c',hill:'#e7c0cf',tree:'#eb97b5',accent:'#ffe18c'},
  {name:'星際基地',sky:['#24295f','#8468aa'],grass:'#507b94',hill:'#62779f',tree:'#456b83',accent:'#f5dc86'},
  {name:'魔法森林',sky:['#ffbf81','#fff0ba'],grass:'#91bc72',hill:'#dac58e',tree:'#76aa65',accent:'#ffe071'}
+];
+const WORLD_ROAD_META=[
+ {icon:'🌸',title:'櫻花町',range:'第 1 - 5 關',cover:'assets/worlds/world_1_sakura.png?v=54'},
+ {icon:'🏴‍☠️',title:'海盜島',range:'第 6 - 10 關',cover:'assets/worlds/world_2_pirate.png?v=54'},
+ {icon:'❄️',title:'極地冰原',range:'第 11 - 15 關',cover:'assets/worlds/world_3_ice.png?v=54'},
+ {icon:'🏜️',title:'沙漠古國',range:'第 16 - 20 關',cover:'assets/worlds/world_4_desert.png?v=54'},
+ {icon:'🚀',title:'星際基地',range:'第 21 - 25 關',cover:'assets/worlds/world_5_space.png?v=54'},
+ {icon:'🍄',title:'魔法森林',range:'第 26 - 30 關',cover:'assets/worlds/world_6_forest.png?v=54'}
 ];
 let mode='level',level=1,difficulty='easy',phase='home',soundOn=true,score=0,combo=0,bestCombo=0,timeLeft=60,elapsed=0,spawnClock=0,last=0,active=[],particles=[],texts=[],hammer=null,goal=20,hits=0,golds=0,bossHits=0,bossGoal=0,misses=0,feverTime=0,shake=0,starsEarned=0;
 let progress=load('mole_progress',{unlocked:1,stars:{},best:0});
@@ -523,8 +569,61 @@ function openLeaderboard(){renderLeaderboard();setScreen('leaderboard')}
 
 function setScreen(id){['home','levels','result','paused','shop','collection','tutorial','missionBrief','leaderboard'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing';bgmSync()}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
-function setupMap(){const map=$('levelMap');map.innerHTML='';for(let i=1;i<=30;i++){let b=document.createElement('button'),locked=i>progress.unlocked,best=progress.stars[i]||0;b.innerHTML=(locked?'🔒':i)+`<small>${locked?'未解鎖':'★'.repeat(best)+'☆'.repeat(3-best)}</small>`;b.className=(locked?'locked ':'')+(i===progress.unlocked?'current':'');b.disabled=locked;b.onclick=()=>start(i,'level');map.append(b)}$('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜每5關更換背景`}
+
+function setupMap(){
+ const map=$('levelMap');
+ map.className='map journey-map';
+ map.innerHTML='';
+ for(let w=0;w<6;w++){
+  const meta=WORLD_ROAD_META[w], startLevel=w*5+1, endLevel=startLevel+4;
+  const section=document.createElement('section');
+  section.className='road-world '+(w%2===0?'left':'right');
+  section.style.setProperty('--world-bg',`url(${meta.cover})`);
+  const state = progress.unlocked>endLevel ? 'complete' : (progress.unlocked>=startLevel ? 'current' : 'locked');
+  if(state==='complete')section.classList.add('complete-world');
+  if(state==='current')section.classList.add('current-world');
+  let totalStars=0, unlockedCount=0;
+  for(let lv=startLevel;lv<=endLevel;lv++){
+   totalStars += (progress.stars[lv]||0);
+   if(lv<=progress.unlocked)unlockedCount++;
+  }
+  const statusText = state==='complete' ? `已完成・${totalStars}⭐` : state==='current' ? `冒險中・已開 ${unlockedCount}/5 關` : '尚未解鎖';
+  const head=document.createElement('div');
+  head.className='road-world-head';
+  head.innerHTML=`<div class="road-world-title"><span>${meta.icon}</span><b>${meta.title}</b></div><div class="road-world-status">${statusText}</div>`;
+  section.append(head);
+  const range=document.createElement('div');
+  range.className='road-world-range';
+  range.textContent=meta.range;
+  section.append(range);
+  const levels=document.createElement('div');
+  levels.className='road-levels';
+  for(let lv=startLevel;lv<=endLevel;lv++){
+   const locked = lv>progress.unlocked;
+   const stars = progress.stars[lv]||0;
+   const btn=document.createElement('button');
+   btn.type='button';
+   btn.className='level-node'+(locked?' locked':'')+(lv===progress.unlocked?' current':'')+(!locked&&stars>0?' cleared':'');
+   btn.disabled=locked;
+   btn.innerHTML=`<span class="num">${locked?'🔒':lv}</span><small>${locked?'未解鎖':('★'.repeat(stars)+'☆'.repeat(3-stars))}</small>`;
+   btn.title = locked ? `第 ${lv} 關尚未解鎖` : `前往第 ${lv} 關`;
+   btn.onclick=()=>start(lv,'level');
+   levels.append(btn);
+  }
+  section.append(levels);
+  const tip=document.createElement('div');
+  tip.className='road-level-tip';
+  tip.textContent=state==='locked'?'先通過前面的世界再來這裡冒險！':state==='complete'?'這個世界已全數解鎖，隨時可以回來刷星星！':'繼續沿著小路前進，解鎖下一個世界！';
+  section.append(tip);
+  const connector=document.createElement('div');
+  connector.className='road-connector';
+  section.append(connector);
+  map.append(section);
+ }
+ $('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜沿著小路闖過六大世界！`;
+}
 function openLevels(){setupMap();setScreen('levels')}
+
 // V4.7 — Distinct stage objectives across 30 levels, with harder targets on later worlds.
 // The difficulty selector changes BOTH the goal and Boss HP, not just mole speed.
 const LEVEL_OBJECTIVES=[
