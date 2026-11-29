@@ -3,7 +3,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="#f7bc74" name="theme-color"/><meta content="V5.2-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V5.2｜六世界三難度原創配樂</title>
+<meta content="#f7bc74" name="theme-color"/><meta content="V5.3-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V5.3｜六世界三難度原創配樂</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -126,7 +126,7 @@
 @keyframes premiumMagic{0%,100%{opacity:.2;transform:rotate(-15deg) scale(.65)}50%{opacity:1;transform:rotate(15deg) scale(1.32)}}
 @media(prefers-reduced-motion:reduce){#home .premium-home-picture,#home .premium-quickmenu,#home .premium-home-artboard:after{animation:none!important}}
 
-/* V5.2 stable animation: only independent overlays move; artwork pixels stay fixed */
+/* V5.3 stable animation: only independent overlays move; artwork pixels stay fixed */
 #home .premium-home-picture{animation:none!important;filter:none!important;will-change:auto!important}
 #home .stable-particle{position:absolute;z-index:2;pointer-events:none;user-select:none;transform:translate(-50%,-50%);text-shadow:0 0 8px #fff9b2,0 0 16px #ffda6a;animation:stableSparkle var(--dur,3.3s) ease-in-out infinite;animation-delay:var(--delay,0s);opacity:0}
 #home .stable-particle.petal{color:#ffe4f4;text-shadow:0 1px 3px #b45288;animation:stablePetal var(--dur,7s) linear infinite}
@@ -135,6 +135,14 @@
 @keyframes stablePetal{0%{opacity:0;transform:translate(-50%,-50%) translate(0,-20px) rotate(0)}15%{opacity:.84}85%{opacity:.82}100%{opacity:0;transform:translate(-50%,-50%) translate(43px,90px) rotate(230deg)}}
 @keyframes stableHeart{0%,100%{opacity:.05;transform:translate(-50%,-50%) translateY(5px) scale(.8)}50%{opacity:.8;transform:translate(-50%,-50%) translateY(-12px) scale(1.1)}}
 @media(prefers-reduced-motion:reduce){#home .stable-particle{animation:none!important;opacity:0!important}}
+
+/* V5.3 collectible equip controls and visible in-game decorations */
+.collection-type{font-size:10px;color:#87587d;font-weight:900;margin:3px 0}
+.collection-action{width:100%;padding:6px 2px;border:0;border-radius:11px;background:linear-gradient(#ffdb7b,#f9aa4c);color:#723a29;font-weight:900;cursor:pointer;box-shadow:0 2px 0 #d8893f;font-size:12px}
+.collection-action.equipped{background:linear-gradient(#b1f3cb,#67d9a1);color:#195c47;box-shadow:0 2px 0 #36a071}
+.collection-action:disabled{background:#d4d1d9;color:#807985;box-shadow:none;cursor:default}
+.collection-equipped{font-size:12px;font-weight:900;color:#7b4d77;background:#fff9e9;border:2px solid #efc4de;border-radius:12px;padding:9px;margin:9px 0;line-height:1.8}
+.collection-card.equipped{box-shadow:0 0 0 2px #77dcb2,0 4px 0 #59b997}
 </style>
 <style>
 .music-settings{border:2px solid #ffd98c;background:#fff6dc;border-radius:16px;padding:10px 13px;margin:10px 0;text-align:left;box-shadow:0 3px 0 #e6ab69;}
@@ -203,10 +211,11 @@
 <p class="collection-lead">打開寶箱得到的收藏禮物，蒐集可愛徽章與限定造型！</p>
 <div class="collection-top"><span id="collectionCount">已收集 0 / 12</span><span id="collectionWallet">🎁 可開啟 0 份禮物</span></div>
 <div class="collection-progress"><div id="collectionProgress"></div></div>
+<div id="collectionEquipped" class="collection-equipped">目前裝備：尚未裝備</div>
 <div class="collection-tabs" id="collectionTabs"><button class="active" data-rarity="all">全部</button><button data-rarity="common">普通</button><button data-rarity="rare">稀有</button><button data-rarity="legendary">傳說</button></div>
 <div class="collection-grid" id="collectionGrid"></div>
 <div class="buttons"><button class="btn collection-open-btn" id="collectionOpen">🎁 開啟收藏禮物</button><button class="btn secondary" id="collectionBack">🏠 返回首頁</button></div>
-<p class="note">開箱後會永久紀錄收藏；重複獎勵會轉換成金幣。紀錄儲存在此瀏覽器。</p>
+<p class="note">每類可裝備一件。造型顯示在普通地鼠頭上、敲擊特效顯示在命中時、徽章顯示在遊戲畫面右上角。開箱／裝備資料儲存在此瀏覽器。</p>
 </div>
 <div aria-label="收藏禮物開箱結果" aria-live="polite" class="collection-reveal" hidden="" id="collectionReveal" role="dialog">
 <div class="reveal-halo"></div><div class="reveal-sparkles">✦ ✨ ★ ✧ ✦</div>
@@ -236,7 +245,7 @@
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
 <p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V5.2 六世界三難度音樂版 · 八種地鼠・30關 · GitHub Pages</div>
+</main><div class="footer">鼠除大作戰 · V5.3 六世界三難度音樂版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
@@ -325,21 +334,38 @@ function updateHomeWallet(){const el=$('homeWallet');if(el)el.textContent=`🪙 
 
 // V4.7: collectible gifts earned from existing treasure chests.
 const COLLECTION_CATALOG=[
- {id:'berry',name:'草莓小帽',icon:'🍓',rarity:'common'},
- {id:'clover',name:'幸運四葉草',icon:'🍀',rarity:'common'},
- {id:'star',name:'星星徽章',icon:'🌟',rarity:'common'},
- {id:'cookie',name:'甜心餅乾',icon:'🍪',rarity:'common'},
- {id:'shell',name:'海盜貝殼',icon:'🐚',rarity:'common'},
- {id:'snow',name:'冰晶紀念章',icon:'❄️',rarity:'common'},
- {id:'gem',name:'魔法藍寶石',icon:'💎',rarity:'rare'},
- {id:'moon',name:'月光護符',icon:'🌙',rarity:'rare'},
- {id:'rainbow',name:'彩虹勳章',icon:'🌈',rarity:'rare'},
- {id:'crown',name:'國王皇冠',icon:'👑',rarity:'rare'},
- {id:'phoenix',name:'傳說鳳凰羽',icon:'🪶',rarity:'legendary'},
- {id:'dragon',name:'星龍寶玉',icon:'🔮',rarity:'legendary'}
+ {id:'berry',name:'草莓小帽',icon:'🍓',rarity:'common',type:'hat'},
+ {id:'clover',name:'幸運四葉草',icon:'🍀',rarity:'common',type:'effect'},
+ {id:'star',name:'星星徽章',icon:'🌟',rarity:'common',type:'effect'},
+ {id:'cookie',name:'甜心餅乾',icon:'🍪',rarity:'common',type:'badge'},
+ {id:'shell',name:'海盜貝殼',icon:'🐚',rarity:'common',type:'hat'},
+ {id:'snow',name:'冰晶紀念章',icon:'❄️',rarity:'common',type:'effect'},
+ {id:'gem',name:'魔法藍寶石',icon:'💎',rarity:'rare',type:'badge'},
+ {id:'moon',name:'月光護符',icon:'🌙',rarity:'rare',type:'badge'},
+ {id:'rainbow',name:'彩虹勳章',icon:'🌈',rarity:'rare',type:'effect'},
+ {id:'crown',name:'國王皇冠',icon:'👑',rarity:'rare',type:'hat'},
+ {id:'phoenix',name:'傳說鳳凰羽',icon:'🪶',rarity:'legendary',type:'effect'},
+ {id:'dragon',name:'星龍寶玉',icon:'🔮',rarity:'legendary',type:'badge'}
 ];
 const RARITY_LABEL={common:'普通',rare:'稀有',legendary:'傳說'};
 let collectionFilter='all',collectionRevealTimer=null,collectionOpening=false;
+const COLLECTION_TYPE_LABEL={hat:'🐹 造型',effect:'✨ 敲擊特效',badge:'🏅 個人徽章'};
+function equippedCollection(){
+ if(!wallet.collectionEquipped||typeof wallet.collectionEquipped!=='object')wallet.collectionEquipped={};
+ for(const t of ['hat','effect','badge']){
+  const id=wallet.collectionEquipped[t];
+  if(id && (!ownedCollection().includes(id)||!COLLECTION_CATALOG.some(x=>x.id===id&&x.type===t)))delete wallet.collectionEquipped[t];
+ }
+ return wallet.collectionEquipped;
+}
+function equipmentItem(type){return COLLECTION_CATALOG.find(item=>item.id===equippedCollection()[type])||null}
+function equipCollection(id){
+ if(collectionOpening||!ownedCollection().includes(id))return;
+ const item=COLLECTION_CATALOG.find(x=>x.id===id);if(!item)return;
+ const equip=equippedCollection();equip[item.type]=equip[item.type]===id?null:id;
+ saveWallet();renderCollection();showToast(equip[item.type]?`✅ 已裝備「${item.name}」`:`已卸下「${item.name}」`);
+}
+
 function ownedCollection(){if(!Array.isArray(wallet.collectionIds))wallet.collectionIds=[];return wallet.collectionIds}
 function renderCollection(){
  const owned=ownedCollection(),grid=$('collectionGrid');grid.replaceChildren();
@@ -347,6 +373,8 @@ function renderCollection(){
  $('collectionWallet').textContent=`🎁 可開啟 ${Math.max(0,wallet.gifts||0)} 份禮物`;
  $('collectionProgress').style.width=(owned.length/COLLECTION_CATALOG.length*100)+'%';
  $('collectionOpen').disabled=collectionOpening||(wallet.gifts||0)<=0;
+ const eq=equippedCollection();
+ $('collectionEquipped').textContent='目前裝備　'+['hat','effect','badge'].map(t=>`${COLLECTION_TYPE_LABEL[t]}：${equipmentItem(t)?.name||'未裝備'}`).join('　｜　');
  document.querySelectorAll('#collectionTabs button').forEach(b=>b.classList.toggle('active',b.dataset.rarity===collectionFilter));
  COLLECTION_CATALOG.filter(item=>collectionFilter==='all'||item.rarity===collectionFilter).forEach((item,i)=>{
   const has=owned.includes(item.id),card=document.createElement('div');
@@ -354,7 +382,14 @@ function renderCollection(){
   const icon=document.createElement('div');icon.className='collection-icon';icon.textContent=has?item.icon:'❔';
   const title=document.createElement('div');title.className='collection-name';title.textContent=has?item.name:'尚未獲得';
   const tag=document.createElement('div');tag.className='collection-tag';tag.textContent=RARITY_LABEL[item.rarity];
-  card.append(icon,title,tag);grid.append(card);
+  const kind=document.createElement('div');kind.className='collection-type';kind.textContent=COLLECTION_TYPE_LABEL[item.type];
+  const button=document.createElement('button');button.type='button';button.className='collection-action';
+  const isEquipped=eq[item.type]===item.id;
+  button.textContent=!has?'🔒 尚未取得':isEquipped?'✓ 已裝備・點擊卸下':'裝備';
+  button.disabled=!has||collectionOpening;button.classList.toggle('equipped',isEquipped);
+  if(has)button.onclick=()=>equipCollection(item.id);
+  card.classList.toggle('equipped',isEquipped);
+  card.append(icon,title,tag,kind,button);grid.append(card);
  });
 }
 function openCollection(){collectionFilter='all';renderCollection();setScreen('collection')}
@@ -425,12 +460,18 @@ hammerOwnership();
 
 function rewardChest(p){
  wallet.opened=(wallet.opened||0)+1;
+ wallet.chestsSinceGift=Math.max(0,Number(wallet.chestsSinceGift)||0)+1;
+ const guaranteed=wallet.chestsSinceGift>=10;
  const v=Math.random();let note='';
- if(v<.45){const n=10+Math.floor(Math.random()*5)*10;addCoins(n);note=`金幣 +${n}！`;}
- else if(v<.67){timeLeft+=5;note='時間 +5 秒！';}
- else if(v<.83){freezeTime=3;note='❄️ 地鼠冰凍 3 秒！';}
- else if(v<.97){doubleTime=10;note='⭐ 10 秒分數 ×2！';}
- else {wallet.gifts=(wallet.gifts||0)+1;note='🎀 收藏禮物 +1！到收藏室開啟！';}
+ // Every tenth chest without a gift awards one; each earlier chest has a 15% chance.
+ if(guaranteed||v<.15){wallet.gifts=(wallet.gifts||0)+1;wallet.chestsSinceGift=0;note=guaranteed?'🎀 保底收藏禮物 +1！':'🎀 收藏禮物 +1！';}
+ else{
+  const r=(v-.15)/.85;
+  if(r<.45){const n=10+Math.floor(Math.random()*5)*10;addCoins(n);note=`金幣 +${n}！`;}
+  else if(r<.67){timeLeft+=5;note='時間 +5 秒！';}
+  else if(r<.83){freezeTime=3;note='❄️ 地鼠冰凍 3 秒！';}
+  else {doubleTime=10;note='⭐ 10 秒分數 ×2！';}
+ }
  saveWallet();rewardFx.push({x:p.x,y:p.y-75,t:0,kind:'chest_open'});
  floating('🎁 '+note,p.x,p.y-100,'#fff3a1',28);showToast(note);particleBurst(p.x,p.y-65,'star',18);
  updateHomeWallet();
@@ -602,7 +643,7 @@ function spawn(){
 function particleBurst(x,y,type='star',num=12){let colors=type==='bomb'?['#55505f','#ff6a50','#f9ca60']:type==='heart'?['#fba6d3','#ff7398','#fff5bb']:['#ffe26c','#ffffff','#ff9b51','#ffd15a'];for(let j=0;j<num;j++){let a=rnd(0,TAU),v=rnd(65,225);particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-65,life:rnd(.35,.85),max:.85,color:colors[j%colors.length],size:rnd(3,10),shape:Math.random()<.55?'star':'dot'})}}
 function floating(s,x,y,color='#fff6ac',size=32){texts.push({s,x,y,life:1.1,size,color})}
 function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms)}catch{}}
-// V5.0 original WAV impact effects; V5.2 adds 19 original looping BGM tracks.
+// V5.0 original WAV impact effects; V5.3 adds 19 original looping BGM tracks.
 const SFX_FILES={hit:'mole_hit',fast:'mole_fast',gold:'mole_gold',bomb:'mole_bomb',heart:'mole_heart',rainbow:'mole_rainbow',boss:'boss_hit',bossdefeat:'boss_defeat',chest:'chest_open',combo:'combo',miss:'miss',goldspawn:'gold_spawn',start:'ui_confirm',victory:'victory',defeat:'defeat',click:'ui_click'};
 const sfxBuffers={},sfxPool={},SFX_BASE='assets/audio/sfx/';
 let sfxVolume=0.52;
@@ -620,7 +661,7 @@ function beep(type){
 }
 preloadSfx();
 
-// V5.2: 19 original ~2-minute multi-section arrangements, six worlds x three difficulties plus home. Same-world music continues across levels.
+// V5.3: 19 original ~2-minute multi-section arrangements, six worlds x three difficulties plus home. Same-world music continues across levels.
 const WORLD_MUSIC_NAMES=['sakura','pirate','ice','desert','space','forest'];
 const BGM_BASE='assets/audio/bgm/';
 let bgmVolume=0.38, bgmAudio=null, bgmKey='', bgmEnabled=false, bgmSwapToken=0;
@@ -675,7 +716,7 @@ function hitAt(x,y){
    target.hitFlash=.32;
    target.age=0;
    shake=6;particleBurst(p.x,p.y-95,'star',13);
-   hits++;combo++;bestCombo=Math.max(bestCombo,combo);
+   hits++;combo++;bestCombo=Math.max(bestCombo,combo);drawEquippedHitEffect(p);
    score+=2*(doubleTime>0?2:1);
    if(target.hp>0){
      floating(`BONK! 👑 ${target.hp}/${target.maxHp}`,p.x,p.y-140,'#ffe082',27);
@@ -685,7 +726,7 @@ function hitAt(x,y){
      floating('👑 國王擊敗！',p.x,p.y-145,'#fff19a',34);
      particleBurst(p.x,p.y-80,'star',30);
    }
-   beep(target.hp>0?'boss':'bossdefeat');haptic(35);
+   drawEquippedHitEffect(p);beep(target.hp>0?'boss':'bossdefeat');haptic(35);
    if(combo===5||combo===10||combo===20){
      floating(combo===20?'FEVER!':`${combo} COMBO!`,480,160,'#ffec6b',44);
      particleBurst(480,200,'star',32);beep('combo');if(combo===20)feverTime=7;
@@ -985,7 +1026,31 @@ function drawBossHp(m,p){
  for(let j=1;j<m.maxHp;j++){ctx.beginPath();ctx.moveTo(x+w*j/m.maxHp,y);ctx.lineTo(x+w*j/m.maxHp,y+h);ctx.stroke()}
  ctx.restore();
 }
-function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i]);if(m&&m.type==='boss'&&m.stage!=='hit')drawBossHp(m,holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
+function drawEquippedMoleHat(m,p){
+ const item=equipmentItem('hat');
+ if(!item||m.type!=='normal'||m.stage==='hide'||m.out<.7)return;
+ ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';
+ ctx.font='45px "Apple Color Emoji","Segoe UI Emoji",sans-serif';
+ ctx.shadowColor='#fff8d1';ctx.shadowBlur=4;
+ ctx.fillText(item.icon,p.x+5,p.y-147);
+ ctx.restore();
+}
+function drawEquippedBadge(){
+ const item=equipmentItem('badge');if(!item||phase!=='playing')return;
+ ctx.save();ctx.fillStyle='#53326ec7';ctx.strokeStyle='#ffefb2';ctx.lineWidth=3;
+ ctx.beginPath();ctx.roundRect(799,16,146,42,16);ctx.fill();ctx.stroke();
+ ctx.font='25px "Segoe UI Emoji",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(item.icon,824,37);
+ ctx.fillStyle='#fff8df';ctx.font='bold 16px sans-serif';ctx.fillText('我的徽章',889,38);
+ ctx.restore();
+}
+function drawEquippedHitEffect(p){
+ const item=equipmentItem('effect');if(!item)return;
+ for(let i=0;i<5;i++){
+  const a=i*Math.PI*2/5+elapsed*3,rad=30+i*6;
+  floating(item.icon,p.x+Math.cos(a)*rad,p.y-80+Math.sin(a)*rad,'#fff3bb',21);
+ }
+}
+function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m){mole(m);drawEquippedMoleHat(m,holes[i])}frontHole(holes[i]);if(m&&m.type==='boss'&&m.stage!=='hit')drawBossHp(m,holes[i])}drawV4Overlays();drawEquippedBadge();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
 function frame(ts){if(!last)last=ts;let dt=Math.min(.05,(ts-last)/1000);last=ts;update(dt);render();requestAnimationFrame(frame)}
 canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;hitAt(x,y)});canvas.addEventListener('contextmenu',e=>e.preventDefault());
 initPlayer();$('homeStart').onclick=()=>{if(savePlayer(false))openLevels()};$('savePlayerName').onclick=()=>savePlayer();$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter'){savePlayer();$('playerName').blur()}});$('openLeaderboard').onclick=()=>{savePlayer(false);openLeaderboard()};$('rankBack').onclick=()=>setScreen('home');document.querySelectorAll('[data-rank-mode]').forEach(b=>b.onclick=()=>{rankMode=b.dataset.rankMode;renderLeaderboard()});updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openCollection').onclick=openCollection;$('collectionBack').onclick=()=>setScreen('home');$('collectionOpen').onclick=openCollectibleGift;$('revealClose').onclick=closeCollectionReveal;document.querySelectorAll('#collectionTabs button').forEach(b=>b.onclick=()=>{collectionFilter=b.dataset.rarity;renderCollection()});$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').title=soundOn?'音樂與音效開啟':'音樂與音效關閉';bgmSync();};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;bgmSync();document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused');bgmSync()});
