@@ -3,7 +3,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="#f7bc74" name="theme-color"/><meta content="V5.4-roadmap-level-select-20261129" name="game-build"/><title>鼠除大作戰 V5.4｜六界小路關卡地圖版</title>
+<meta content="#f7bc74" name="theme-color"/><meta content="V5.4.2-clickable-roadmap-20261129" name="game-build"/><title>鼠除大作戰 V5.4.2｜可點擊六界闖關地圖</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -127,6 +127,25 @@
 @keyframes roadPulse{50%{transform:translateY(-1px) scale(1.03)}}
 @media(max-width:860px){.road-world{width:min(520px,calc(100% - 18px))}.road-world.left,.road-world.right{align-self:center}.road-world .road-connector{display:none}#levelMap.journey-map::before{left:16px;transform:none;width:8px;opacity:.35}.road-levels{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:560px){.level-road-preview{margin:8px auto}.road-world{min-height:172px;padding:10px 10px 9px;border-radius:20px}.road-world-title{font-size:18px}.road-world-status{font-size:11px;padding:4px 8px}.road-levels{grid-template-columns:repeat(3,minmax(0,1fr))}.level-node{min-height:58px;border-radius:15px}.level-node .num{font-size:18px}.level-node small{font-size:9px}#levels .panel{padding:12px 8px}}
+
+
+/* V5.4.2 ACTUAL interactive world map: art is clickable, not a detached preview */
+#levels .panel{width:min(930px,100%);display:flex;flex-direction:column;align-items:stretch}
+#levels .panel > h2,#levels .panel > .sub,#levels .panel > .difficulty{flex-shrink:0}
+#levelMap.playable-road-map{position:relative;display:block;width:min(100%,760px);height:auto;aspect-ratio:941/1672;max-width:760px;margin:10px auto 14px;padding:0;border:5px solid #fff1c7;border-radius:22px;overflow:hidden;background:#d8e9da url('assets/ui/level_select_preview.png?v=541') center/100% 100% no-repeat;box-shadow:0 8px 20px #4d34265c}
+#levelMap.playable-road-map::before{content:none}
+#levelMap .road-hit{position:absolute;z-index:4;display:grid;place-items:center;padding:0;min-height:0;width:9.1%;height:5.2%;border-radius:50%;border:2px solid #fff7cb;background:linear-gradient(155deg,#fff8d8d9,#ffd163b6);box-shadow:0 2px 7px #462c2470;color:#6a341a;font-weight:1000;font-size:clamp(12px,2vw,20px);line-height:1.05;cursor:pointer;transform:translate(-50%,-50%);touch-action:manipulation}
+#levelMap .road-hit:hover:not(:disabled){background:#fff7a6ed;border-color:#fff;box-shadow:0 0 0 4px #ffe96b88,0 5px 15px #58382775;filter:brightness(1.04)}
+#levelMap .road-hit:active:not(:disabled){transform:translate(-50%,-50%) scale(.91)}
+#levelMap .road-hit.locked{opacity:.93;background:#8c8e9ddd;border-color:#d5d0df;color:#fff;cursor:not-allowed}
+#levelMap .road-hit.current{background:linear-gradient(#fff9aa,#ffa91e);border:3px solid #fff8d9;box-shadow:0 0 0 4px #ffca45,0 0 20px #ffcc3f;animation:roadNodeHalo 1.7s ease-in-out infinite}
+#levelMap .road-hit.cleared{background:linear-gradient(#fff9e8d9,#ffe39fdc);border-color:#fff0a9}
+#levelMap .road-hit small{font-size:9px;line-height:1;white-space:nowrap;color:inherit}
+#levelMap .road-hit .road-num{display:block;font-size:1.08em}
+#levelMap .road-hit:focus-visible{outline:4px solid #fff4a2;outline-offset:3px}
+@keyframes roadNodeHalo{50%{box-shadow:0 0 0 5px #ffcc4caa,0 0 25px #fff1a1}}
+#levelMap .road-hint{position:absolute;z-index:5;left:14%;bottom:1%;width:72%;pointer-events:none;text-align:center;padding:7px;color:#673e22;background:#fff7d4e8;border:2px solid #e7b86d;border-radius:14px;font-size:clamp(10px,1.5vw,15px);font-weight:1000;box-shadow:0 2px 8px #61452a66}
+@media(max-width:540px){#levels .panel{padding:8px 6px}#levelMap.playable-road-map{width:100%;border-width:3px;border-radius:12px}#levelMap .road-hit{width:10%;height:5.2%;font-size:clamp(10px,2.8vw,15px);border-width:1px}#levelMap .road-hit small{font-size:7px}#levelMap .road-hint{padding:5px}}
 
 </style>
 <style>
@@ -263,7 +282,7 @@
 <button class="btn green" hidden="" id="revealClose">收下收藏 ✨</button>
 </div>
 </section>
-<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button class="selected" data-diff="easy">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="level-road-preview"><img alt="六界闖關地圖預覽" src="assets/ui/level_select_preview.png?v=54"></div><div class="map journey-map" id="levelMap"></div><p class="note">沿著小路挑戰六大世界！完成關卡可解鎖下一關，進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back="">↩ 回首頁</button></div></div></section>
+<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button class="selected" data-diff="easy">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map playable-road-map" id="levelMap" aria-label="可操作的六大世界關卡地圖"></div><p class="note">沿著小路挑戰六大世界！完成關卡可解鎖下一關，進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back="">↩ 回首頁</button></div></div></section>
 <section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><p class="note" id="recordNotice"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
 <section class="overlay" id="paused"><div class="panel"><h2>⏸ 遊戲暫停</h2><p>魔法星星槌準備好了嗎？</p><div class="buttons"><button class="btn green" id="resume">▶ 繼續遊戲</button><button class="btn secondary" id="quit">🏠 返回首頁</button></div></div></section>
 <section aria-label="新地鼠登場教學" aria-live="polite" class="overlay tutorial-layer" id="tutorial"><div class="tutorial-panel">
@@ -570,59 +589,44 @@ function openLeaderboard(){renderLeaderboard();setScreen('leaderboard')}
 function setScreen(id){['home','levels','result','paused','shop','collection','tutorial','missionBrief','leaderboard'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing';bgmSync()}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
 
+const ROAD_POSITIONS=[
+ [29.9,85.0],[41.6,85.1],[53.1,85.2],[64.0,85.0],[74.2,84.2],
+ [73.3,70.4],[61.8,70.4],[50.6,70.4],[40.8,70.4],[30.8,70.3],
+ [31.4,56.7],[43.0,56.6],[55.0,56.0],[65.0,55.7],[76.0,54.6],
+ [79.0,42.5],[68.0,42.9],[56.3,42.8],[43.8,42.1],[32.0,41.9],
+ [32.4,31.5],[44.0,31.4],[55.4,31.1],[67.3,30.2],[77.3,28.9],
+ [81.6,19.5],[71.2,18.7],[59.4,18.6],[46.9,18.5],[33.2,18.8]
+];
 function setupMap(){
  const map=$('levelMap');
- map.className='map journey-map';
- map.innerHTML='';
- for(let w=0;w<6;w++){
-  const meta=WORLD_ROAD_META[w], startLevel=w*5+1, endLevel=startLevel+4;
-  const section=document.createElement('section');
-  section.className='road-world '+(w%2===0?'left':'right');
-  section.style.setProperty('--world-bg',`url(${meta.cover})`);
-  const state = progress.unlocked>endLevel ? 'complete' : (progress.unlocked>=startLevel ? 'current' : 'locked');
-  if(state==='complete')section.classList.add('complete-world');
-  if(state==='current')section.classList.add('current-world');
-  let totalStars=0, unlockedCount=0;
-  for(let lv=startLevel;lv<=endLevel;lv++){
-   totalStars += (progress.stars[lv]||0);
-   if(lv<=progress.unlocked)unlockedCount++;
-  }
-  const statusText = state==='complete' ? `已完成・${totalStars}⭐` : state==='current' ? `冒險中・已開 ${unlockedCount}/5 關` : '尚未解鎖';
-  const head=document.createElement('div');
-  head.className='road-world-head';
-  head.innerHTML=`<div class="road-world-title"><span>${meta.icon}</span><b>${meta.title}</b></div><div class="road-world-status">${statusText}</div>`;
-  section.append(head);
-  const range=document.createElement('div');
-  range.className='road-world-range';
-  range.textContent=meta.range;
-  section.append(range);
-  const levels=document.createElement('div');
-  levels.className='road-levels';
-  for(let lv=startLevel;lv<=endLevel;lv++){
-   const locked = lv>progress.unlocked;
-   const stars = progress.stars[lv]||0;
-   const btn=document.createElement('button');
-   btn.type='button';
-   btn.className='level-node'+(locked?' locked':'')+(lv===progress.unlocked?' current':'')+(!locked&&stars>0?' cleared':'');
-   btn.disabled=locked;
-   btn.innerHTML=`<span class="num">${locked?'🔒':lv}</span><small>${locked?'未解鎖':('★'.repeat(stars)+'☆'.repeat(3-stars))}</small>`;
-   btn.title = locked ? `第 ${lv} 關尚未解鎖` : `前往第 ${lv} 關`;
-   btn.onclick=()=>start(lv,'level');
-   levels.append(btn);
-  }
-  section.append(levels);
-  const tip=document.createElement('div');
-  tip.className='road-level-tip';
-  tip.textContent=state==='locked'?'先通過前面的世界再來這裡冒險！':state==='complete'?'這個世界已全數解鎖，隨時可以回來刷星星！':'繼續沿著小路前進，解鎖下一個世界！';
-  section.append(tip);
-  const connector=document.createElement('div');
-  connector.className='road-connector';
-  section.append(connector);
-  map.append(section);
+ map.className='map playable-road-map';
+ map.replaceChildren();
+ for(let lv=1;lv<=30;lv++){
+  const locked=lv>progress.unlocked, stars=Math.min(3,progress.stars[lv]||0), p=ROAD_POSITIONS[lv-1];
+  const b=document.createElement('button');b.type='button';
+  b.className='road-hit'+(locked?' locked':'')+(lv===progress.unlocked?' current':'')+(stars?' cleared':'');
+  b.style.left=p[0]+'%';b.style.top=p[1]+'%';
+  b.title=locked?`第 ${lv} 關尚未解鎖`: `進入第 ${lv} 關`;
+  b.setAttribute('aria-label',b.title);
+  b.innerHTML=`<span class="road-num">${locked?'🔒':lv}</span>${(!locked&&stars)?`<small>${'★'.repeat(stars)}</small>`:''}`;
+  if(locked){b.disabled=true}else{b.addEventListener('click',()=>start(lv,'level'))}
+  map.append(b)
  }
- $('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜沿著小路闖過六大世界！`;
+ const hint=document.createElement('div');hint.className='road-hint';hint.textContent=`🎯 目前解鎖第 ${progress.unlocked} 關・點選金色關卡開始`;
+ map.append(hint);
+ $('worldLabel').textContent=`六大世界・30 關｜目前解鎖第 ${progress.unlocked} 關`;
 }
-function openLevels(){setupMap();setScreen('levels')}
+function openLevels(){
+ setupMap();setScreen('levels');
+ // First-time players need to see level 1 near the bottom of the tall map.
+ const panel=document.querySelector('#levels .panel'), current=document.querySelector('#levelMap .road-hit.current');
+ requestAnimationFrame(()=>{
+   if(panel&&current){const parent=panel.getBoundingClientRect(), target=current.getBoundingClientRect();
+    const scrollTarget=panel.scrollTop+(target.top-parent.top)-panel.clientHeight*.48;
+    panel.scrollTop=Math.max(0,scrollTarget)}
+ });
+}
+
 
 // V4.7 — Distinct stage objectives across 30 levels, with harder targets on later worlds.
 // The difficulty selector changes BOTH the goal and Boss HP, not just mole speed.
@@ -770,14 +774,14 @@ function wantedBgm(){
    const world=WORLD_MUSIC_NAMES[Math.max(0,Math.min(5,Math.floor((level-1)/5)))];
    return world+'_'+difficulty;
  }
- return 'home_easy';
+ return 'home_cottage';
 }
 function bgmSync(force=false){
  const next=wantedBgm();
  if(!bgmEnabled||!soundOn||document.hidden||bgmVolume===0){if(bgmAudio)bgmAudio.pause();return}
  if(next===bgmKey){if(bgmAudio&&bgmAudio.paused){const p=bgmAudio.play();if(p&&p.catch)p.catch(()=>{})}return}
  const token=++bgmSwapToken;const old=bgmAudio;
- bgmKey=next;const a=new Audio(BGM_BASE+next+'.ogg?v=52');a.loop=true;a.preload='auto';a.volume=0;bgmAudio=a;
+ bgmKey=next;const a=new Audio(BGM_BASE+next+'.ogg?v=cottage20261129');a.loop=true;a.preload='auto';a.volume=0;bgmAudio=a;
  const p=a.play();if(p&&p.catch)p.catch(()=>{});
  // Short 0.5s equal-volume transition; no loud jumps on world or difficulty changes.
  let step=0;const interval=setInterval(()=>{if(token!==bgmSwapToken){clearInterval(interval);a.pause();return}
@@ -785,7 +789,7 @@ function bgmSync(force=false){
   if(old){old.volume=Math.max(0,bgmVolume*(1-x));if(x>=1)old.pause()}
   if(x>=1)clearInterval(interval);
  },50);
- const title=$('musicNow');if(title)title.textContent='🎼 正在播放：'+(next==='home_easy'?'夢幻主畫面':(themes[WORLD_MUSIC_NAMES.indexOf(next.split('_')[0])]?.name||'關卡')+'｜'+({easy:'簡單',normal:'普通',hard:'困難'}[difficulty]));
+ const title=$('musicNow');if(title)title.textContent='🎼 正在播放：'+(next==='home_cottage'?'Cottage Industry｜主畫面':(themes[WORLD_MUSIC_NAMES.indexOf(next.split('_')[0])]?.name||'關卡')+'｜'+({easy:'簡單',normal:'普通',hard:'困難'}[difficulty]));
 }
 function unlockMusic(){bgmEnabled=true;bgmSync()}
 function setBgmVolume(v){bgmVolume=Math.max(0,Math.min(1,Number(v)/100));try{localStorage.setItem('mole_bgm_volume',bgmVolume)}catch(e){};$('bgmValue').textContent=Math.round(bgmVolume*100)+'%';if(bgmAudio)bgmAudio.volume=bgmVolume;if(bgmVolume>0)bgmSync()}
