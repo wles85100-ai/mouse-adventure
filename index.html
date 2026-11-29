@@ -3,7 +3,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="#f7bc74" name="theme-color"/><meta content="V4.9-premium-home-art-20261129" name="game-build"/><title>鼠除大作戰 V4.9｜夢幻美術首頁</title>
+<meta content="#f7bc74" name="theme-color"/><meta content="V4.9.2-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V4.9.2｜全版動態首頁</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -94,8 +94,8 @@
 <style>
 /* V4.9: art-direct homepage based on the provided reference, rather than game backgrounds */
 #home{padding:0;background:#3b293f;overflow:hidden;align-items:center;justify-content:center}
-#home .premium-home-artboard{position:relative;aspect-ratio:1672/941;width:min(100%,calc(100% * 1));max-height:100%;margin:auto;flex:none;isolation:isolate;overflow:hidden;background:#bce8ff;box-shadow:0 0 0 2px #fff0b9}
-@supports (width: min(10px, 10%)){#home .premium-home-artboard{width:min(100%, calc(100dvh * 1.50))}}
+#home .premium-home-artboard{position:relative;aspect-ratio:auto;width:100%;height:100%;max-height:none;margin:0;flex:none;isolation:isolate;overflow:hidden;background:#bce8ff;box-shadow:0 0 0 2px #fff0b9}
+/* artboard fills the entire game viewport; no black letterbox */
 #home .premium-home-picture{width:100%;height:100%;display:block;object-fit:fill;user-select:none;pointer-events:none}
 #home .premium-hotspot{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:transparent;border:0;padding:0;cursor:pointer;border-radius:25%;z-index:3;transition:filter .2s,box-shadow .2s,transform .12s}
 #home .premium-hotspot:hover{box-shadow:inset 0 0 0 3px #fff9aabb;filter:drop-shadow(0 0 12px #ffe270);background:#fff9b90b}
@@ -116,13 +116,22 @@
 #home .premium-menu-grid button:nth-child(3){background:linear-gradient(#79cbe2,#368dbb)}
 #home .premium-menu-note{font-size:12px;margin:13px 0 0;color:#91654c}
 @media(max-width:650px){#home .premium-quickmenu{font-size:10px;padding:3px 7px;bottom:.5%}#home .premium-home-menu{inset:4% 5%;border-width:3px;padding:9px}#home .premium-menu-title{margin-bottom:4px}#home .premium-menu-label{margin-bottom:2px}#home #playerName{padding:5px}#home #savePlayerName,#home .premium-menu-grid button{padding:5px 7px;font-size:11px}#home .premium-wallet{margin:5px auto;font-size:11px;padding:4px}#home .premium-menu-note{font-size:10px;margin-top:5px}}
+
+/* V4.9.1 image animation: the animated WebP is a real multi-frame image. */
+#home .premium-home-picture{filter:saturate(1.055);will-change:filter;animation:premiumFrameGlow 3s ease-in-out infinite}
+@keyframes premiumFrameGlow{0%,100%{filter:saturate(1.04) brightness(1)}50%{filter:saturate(1.085) brightness(1.035)}}
+#home .premium-quickmenu{animation:premiumBreathe 2.2s ease-in-out infinite}
+@keyframes premiumBreathe{0%,100%{transform:translateY(0);filter:brightness(1)}50%{transform:translateY(-3px);filter:brightness(1.15)}}
+#home .premium-home-artboard:after{content:'✦';position:absolute;left:48%;top:28%;z-index:2;font-size:clamp(15px,2vw,36px);color:#fff5a8;text-shadow:0 0 9px #fff,0 0 24px #ffd02b;pointer-events:none;animation:premiumMagic 1.9s ease-in-out infinite}
+@keyframes premiumMagic{0%,100%{opacity:.2;transform:rotate(-15deg) scale(.65)}50%{opacity:1;transform:rotate(15deg) scale(1.32)}}
+@media(prefers-reduced-motion:reduce){#home .premium-home-picture,#home .premium-quickmenu,#home .premium-home-artboard:after{animation:none!important}}
 </style></head>
 <body>
 <main aria-label="鼠除大作戰遊戲" class="shell" id="shell"><canvas aria-label="打地鼠遊戲畫面" height="660" id="game" width="960"></canvas>
 <div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button aria-label="暫停" class="pill" id="pause">Ⅱ</button></div>
 <div class="toast" id="toast"></div><div aria-live="polite" class="buffs" id="buffs"></div>
 <section class="overlay show" id="home"><div aria-label="鼠除大作戰夢幻首頁" class="premium-home-artboard">
-<img alt="鼠除大作戰精緻手遊主畫面" class="premium-home-picture" draggable="false" src="assets/ui/home_reference.png?v=49"/>
+<img alt="鼠除大作戰精緻手遊主畫面" class="premium-home-picture" draggable="false" src="assets/ui/home_animated.webp?v=492" onerror="this.onerror=null;this.src='assets/ui/home_reference.png?v=492'"/>
 <button aria-label="開始遊戲" class="premium-hotspot" id="homeStart" style="--x:33%;--y:64%;--w:34%;--h:17%" title="開始遊戲"></button>
 <button aria-label="選擇關卡" class="premium-hotspot" id="chooseLevel" style="--x:18%;--y:83%;--w:20%;--h:13%" title="選擇關卡"></button>
 <button aria-label="槌子商店" class="premium-hotspot" id="openShop" style="--x:39%;--y:83%;--w:20%;--h:13%" title="槌子商店"></button>
@@ -183,7 +192,7 @@
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
 <p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V4.9 精緻美術首頁版 · 八種地鼠・30關 · GitHub Pages</div>
+</main><div class="footer">鼠除大作戰 · V4.9.2 無黑邊動態首頁版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
