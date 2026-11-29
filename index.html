@@ -3,7 +3,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="#f7bc74" name="theme-color"/><meta content="V5.0-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V5.0｜全版動態首頁</title>
+<meta content="#f7bc74" name="theme-color"/><meta content="V5.2-full-screen-animated-20261129" name="game-build"/><title>鼠除大作戰 V5.2｜六世界三難度原創配樂</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -126,7 +126,7 @@
 @keyframes premiumMagic{0%,100%{opacity:.2;transform:rotate(-15deg) scale(.65)}50%{opacity:1;transform:rotate(15deg) scale(1.32)}}
 @media(prefers-reduced-motion:reduce){#home .premium-home-picture,#home .premium-quickmenu,#home .premium-home-artboard:after{animation:none!important}}
 
-/* V5.0 stable animation: only independent overlays move; artwork pixels stay fixed */
+/* V5.2 stable animation: only independent overlays move; artwork pixels stay fixed */
 #home .premium-home-picture{animation:none!important;filter:none!important;will-change:auto!important}
 #home .stable-particle{position:absolute;z-index:2;pointer-events:none;user-select:none;transform:translate(-50%,-50%);text-shadow:0 0 8px #fff9b2,0 0 16px #ffda6a;animation:stableSparkle var(--dur,3.3s) ease-in-out infinite;animation-delay:var(--delay,0s);opacity:0}
 #home .stable-particle.petal{color:#ffe4f4;text-shadow:0 1px 3px #b45288;animation:stablePetal var(--dur,7s) linear infinite}
@@ -135,7 +135,15 @@
 @keyframes stablePetal{0%{opacity:0;transform:translate(-50%,-50%) translate(0,-20px) rotate(0)}15%{opacity:.84}85%{opacity:.82}100%{opacity:0;transform:translate(-50%,-50%) translate(43px,90px) rotate(230deg)}}
 @keyframes stableHeart{0%,100%{opacity:.05;transform:translate(-50%,-50%) translateY(5px) scale(.8)}50%{opacity:.8;transform:translate(-50%,-50%) translateY(-12px) scale(1.1)}}
 @media(prefers-reduced-motion:reduce){#home .stable-particle{animation:none!important;opacity:0!important}}
-</style></head>
+</style>
+<style>
+.music-settings{border:2px solid #ffd98c;background:#fff6dc;border-radius:16px;padding:10px 13px;margin:10px 0;text-align:left;box-shadow:0 3px 0 #e6ab69;}
+.music-heading{text-align:center;font-size:18px;font-weight:900;color:#9b522e;margin-bottom:5px}
+.music-settings label{display:flex;justify-content:space-between;font-size:14px;font-weight:800;color:#835233;margin-top:5px}
+.music-settings input[type=range]{width:100%;accent-color:#f28d38;height:19px;cursor:pointer}
+.music-current{text-align:center;color:#8c6b57;font-size:12px;font-weight:bold;margin-top:4px}
+</style>
+</head>
 <body>
 <main aria-label="鼠除大作戰遊戲" class="shell" id="shell"><canvas aria-label="打地鼠遊戲畫面" height="660" id="game" width="960"></canvas>
 <div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button aria-label="暫停" class="pill" id="pause">Ⅱ</button></div>
@@ -175,6 +183,15 @@
 <button id="openLeaderboard" type="button">🏆 排行榜</button>
 <button id="openCollection" type="button">🎁 收藏圖鑑</button>
 <button id="openGuide" type="button">📖 地鼠教學</button>
+</div>
+
+<div class="music-settings" id="musicSettings" aria-label="音樂與音效設定">
+ <div class="music-heading">🎵 音樂設定</div>
+ <label for="bgmVol">背景音樂 <output id="bgmValue">38%</output></label>
+ <input type="range" id="bgmVol" min="0" max="100" step="5" value="38">
+ <label for="sfxVol">敲擊音效 <output id="sfxValue">52%</output></label>
+ <input type="range" id="sfxVol" min="0" max="100" step="5" value="52">
+ <div class="music-current" id="musicNow">🎼 六世界 × 三難度，共 18 首關卡配樂</div>
 </div>
 <p class="premium-menu-note">玩家名稱、排行與收藏目前儲存在這個瀏覽器。</p>
 </div>
@@ -219,7 +236,7 @@
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
 <p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V5.0 無黑邊動態首頁版 · 八種地鼠・30關 · GitHub Pages</div>
+</main><div class="footer">鼠除大作戰 · V5.2 六世界三難度音樂版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
@@ -463,7 +480,7 @@ function recordLeaderboard(achieved){
 function renderLeaderboard(){const records=getLeaderboard().filter(x=>x.mode===rankMode);records.sort((a,b)=>b.score-a.score||b.level-a.level||String(a.at).localeCompare(String(b.at)));const grid=$('rankRows');grid.replaceChildren();$('rankEmpty').hidden=records.length>0;$('rankCurrent').textContent='👑 目前玩家：'+playerName;document.querySelectorAll('[data-rank-mode]').forEach(b=>b.classList.toggle('active',b.dataset.rankMode===rankMode));records.slice(0,30).forEach((r,i)=>{const tr=document.createElement('tr');if(r.name===playerName)tr.className='me';const fields=[i<3?['🥇','🥈','🥉'][i]:String(i+1),r.name,(r.mode==='endless'?'無盡挑戰':`第${r.level}關`)+` · ${{easy:'簡單',normal:'普通',hard:'困難'}[r.difficulty]||'簡單'}`,String(r.score)];fields.forEach(t=>{let cell=document.createElement('td');cell.textContent=t;tr.append(cell)});grid.append(tr)})}
 function openLeaderboard(){renderLeaderboard();setScreen('leaderboard')}
 
-function setScreen(id){['home','levels','result','paused','shop','collection','tutorial','missionBrief','leaderboard'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing'}
+function setScreen(id){['home','levels','result','paused','shop','collection','tutorial','missionBrief','leaderboard'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing';bgmSync()}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
 function setupMap(){const map=$('levelMap');map.innerHTML='';for(let i=1;i<=30;i++){let b=document.createElement('button'),locked=i>progress.unlocked,best=progress.stars[i]||0;b.innerHTML=(locked?'🔒':i)+`<small>${locked?'未解鎖':'★'.repeat(best)+'☆'.repeat(3-best)}</small>`;b.className=(locked?'locked ':'')+(i===progress.unlocked?'current':'');b.disabled=locked;b.onclick=()=>start(i,'level');map.append(b)}$('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜每5關更換背景`}
 function openLevels(){setupMap();setScreen('levels')}
@@ -542,7 +559,7 @@ function start(n,m='level'){
 // V4.7: Every attempt, including retry and next stage, is preceded by an accurate mission card.
 let missionPending=null;
 function showMissionBrief(n,m='level'){
- missionPending={n,m};
+ level=n;mode=m;missionPending={n,m};
  const task=levelMission(n,m),world=themes[Math.floor((n-1)/5)%themes.length];
  const details={
   score:{icon:'⭐',title:`累積 ${task.target} 分`,tip:'60 秒內累積指定分數。敲中一般地鼠、黃金地鼠和其他獎勵地鼠都能加分；注意炸彈會扣 3 分。'},
@@ -585,7 +602,7 @@ function spawn(){
 function particleBurst(x,y,type='star',num=12){let colors=type==='bomb'?['#55505f','#ff6a50','#f9ca60']:type==='heart'?['#fba6d3','#ff7398','#fff5bb']:['#ffe26c','#ffffff','#ff9b51','#ffd15a'];for(let j=0;j<num;j++){let a=rnd(0,TAU),v=rnd(65,225);particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-65,life:rnd(.35,.85),max:.85,color:colors[j%colors.length],size:rnd(3,10),shape:Math.random()<.55?'star':'dot'})}}
 function floating(s,x,y,color='#fff6ac',size=32){texts.push({s,x,y,life:1.1,size,color})}
 function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms)}catch{}}
-// V5.0: original short, gentle WAV sound pack. No BGM yet.
+// V5.0 original WAV impact effects; V5.2 adds 19 original looping BGM tracks.
 const SFX_FILES={hit:'mole_hit',fast:'mole_fast',gold:'mole_gold',bomb:'mole_bomb',heart:'mole_heart',rainbow:'mole_rainbow',boss:'boss_hit',bossdefeat:'boss_defeat',chest:'chest_open',combo:'combo',miss:'miss',goldspawn:'gold_spawn',start:'ui_confirm',victory:'victory',defeat:'defeat',click:'ui_click'};
 const sfxBuffers={},sfxPool={},SFX_BASE='assets/audio/sfx/';
 let sfxVolume=0.52;
@@ -602,6 +619,45 @@ function beep(type){
  }catch(e){}
 }
 preloadSfx();
+
+// V5.2: 19 original ~2-minute multi-section arrangements, six worlds x three difficulties plus home. Same-world music continues across levels.
+const WORLD_MUSIC_NAMES=['sakura','pirate','ice','desert','space','forest'];
+const BGM_BASE='assets/audio/bgm/';
+let bgmVolume=0.38, bgmAudio=null, bgmKey='', bgmEnabled=false, bgmSwapToken=0;
+try{const stored=Number(localStorage.getItem('mole_bgm_volume'));if(Number.isFinite(stored)&&stored>=0&&stored<=1)bgmVolume=stored}catch(e){}
+function wantedBgm(){
+ if(phase==='playing'||phase==='paused'||phase==='missionBrief'||phase==='tutorial'){
+   const world=WORLD_MUSIC_NAMES[Math.max(0,Math.min(5,Math.floor((level-1)/5)))];
+   return world+'_'+difficulty;
+ }
+ return 'home_easy';
+}
+function bgmSync(force=false){
+ const next=wantedBgm();
+ if(!bgmEnabled||!soundOn||document.hidden||bgmVolume===0){if(bgmAudio)bgmAudio.pause();return}
+ if(next===bgmKey){if(bgmAudio&&bgmAudio.paused){const p=bgmAudio.play();if(p&&p.catch)p.catch(()=>{})}return}
+ const token=++bgmSwapToken;const old=bgmAudio;
+ bgmKey=next;const a=new Audio(BGM_BASE+next+'.ogg?v=52');a.loop=true;a.preload='auto';a.volume=0;bgmAudio=a;
+ const p=a.play();if(p&&p.catch)p.catch(()=>{});
+ // Short 0.5s equal-volume transition; no loud jumps on world or difficulty changes.
+ let step=0;const interval=setInterval(()=>{if(token!==bgmSwapToken){clearInterval(interval);a.pause();return}
+  step++;const x=Math.min(1,step/10);a.volume=Math.min(1,bgmVolume*x);
+  if(old){old.volume=Math.max(0,bgmVolume*(1-x));if(x>=1)old.pause()}
+  if(x>=1)clearInterval(interval);
+ },50);
+ const title=$('musicNow');if(title)title.textContent='🎼 正在播放：'+(next==='home_easy'?'夢幻主畫面':(themes[WORLD_MUSIC_NAMES.indexOf(next.split('_')[0])]?.name||'關卡')+'｜'+({easy:'簡單',normal:'普通',hard:'困難'}[difficulty]));
+}
+function unlockMusic(){bgmEnabled=true;bgmSync()}
+function setBgmVolume(v){bgmVolume=Math.max(0,Math.min(1,Number(v)/100));try{localStorage.setItem('mole_bgm_volume',bgmVolume)}catch(e){};$('bgmValue').textContent=Math.round(bgmVolume*100)+'%';if(bgmAudio)bgmAudio.volume=bgmVolume;if(bgmVolume>0)bgmSync()}
+function setSfxVolume(v){sfxVolume=Math.max(0,Math.min(1,Number(v)/100));try{localStorage.setItem('mole_sfx_volume',sfxVolume)}catch(e){};$('sfxValue').textContent=Math.round(sfxVolume*100)+'%'}
+$('bgmVol').value=Math.round(bgmVolume*100);$('bgmValue').textContent=Math.round(bgmVolume*100)+'%';
+$('sfxVol').value=Math.round(sfxVolume*100);$('sfxValue').textContent=Math.round(sfxVolume*100)+'%';
+$('bgmVol').addEventListener('input',e=>setBgmVolume(e.target.value));
+$('sfxVol').addEventListener('input',e=>setSfxVolume(e.target.value));
+// Browsers allow BGM only following an actual user gesture.
+document.addEventListener('pointerdown',unlockMusic,{once:true});
+document.addEventListener('keydown',unlockMusic,{once:true});
+
 function hitAt(x,y){
  if(phase!=='playing')return;
  hammer={x,y,t:0};let target=null;
@@ -932,7 +988,7 @@ function drawBossHp(m,p){
 function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i]);if(m&&m.type==='boss'&&m.stage!=='hit')drawBossHp(m,holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
 function frame(ts){if(!last)last=ts;let dt=Math.min(.05,(ts-last)/1000);last=ts;update(dt);render();requestAnimationFrame(frame)}
 canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;hitAt(x,y)});canvas.addEventListener('contextmenu',e=>e.preventDefault());
-initPlayer();$('homeStart').onclick=()=>{if(savePlayer(false))openLevels()};$('savePlayerName').onclick=()=>savePlayer();$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter'){savePlayer();$('playerName').blur()}});$('openLeaderboard').onclick=()=>{savePlayer(false);openLeaderboard()};$('rankBack').onclick=()=>setScreen('home');document.querySelectorAll('[data-rank-mode]').forEach(b=>b.onclick=()=>{rankMode=b.dataset.rankMode;renderLeaderboard()});updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openCollection').onclick=openCollection;$('collectionBack').onclick=()=>setScreen('home');$('collectionOpen').onclick=openCollectibleGift;$('revealClose').onclick=closeCollectionReveal;document.querySelectorAll('#collectionTabs button').forEach(b=>b.onclick=()=>{collectionFilter=b.dataset.rarity;renderCollection()});$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
+initPlayer();$('homeStart').onclick=()=>{if(savePlayer(false))openLevels()};$('savePlayerName').onclick=()=>savePlayer();$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter'){savePlayer();$('playerName').blur()}});$('openLeaderboard').onclick=()=>{savePlayer(false);openLeaderboard()};$('rankBack').onclick=()=>setScreen('home');document.querySelectorAll('[data-rank-mode]').forEach(b=>b.onclick=()=>{rankMode=b.dataset.rankMode;renderLeaderboard()});updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openCollection').onclick=openCollection;$('collectionBack').onclick=()=>setScreen('home');$('collectionOpen').onclick=openCollectibleGift;$('revealClose').onclick=closeCollectionReveal;document.querySelectorAll('#collectionTabs button').forEach(b=>b.onclick=()=>{collectionFilter=b.dataset.rarity;renderCollection()});$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').title=soundOn?'音樂與音效開啟':'音樂與音效關閉';bgmSync();};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;bgmSync();document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused');bgmSync()});
 requestAnimationFrame(frame);
 </script>
 <script>
