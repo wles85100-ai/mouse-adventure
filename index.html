@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.8-animated-home-leaderboard-20261129"><title>鼠除大作戰 V4.8｜動畫首頁・玩家姓名・收藏・排行榜</title>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#f7bc74" name="theme-color"/><meta content="V4.9-premium-home-art-20261129" name="game-build"/><title>鼠除大作戰 V4.9｜夢幻美術首頁</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -90,56 +91,93 @@
 @media(max-height:650px){.home-characters{height:95px}.home-top h1{font-size:38px}.home-secondary .btn{padding:5px 8px}.home-main{gap:3px}.home-play{padding:7px 25px}.home-subtitle{padding:2px 10px}}
 @media(prefers-reduced-motion:reduce){.home-stage::before,.home-mole,.home-play,.home-top h1{animation:none}}
 </style>
-</head>
+<style>
+/* V4.9: art-direct homepage based on the provided reference, rather than game backgrounds */
+#home{padding:0;background:#3b293f;overflow:hidden;align-items:center;justify-content:center}
+#home .premium-home-artboard{position:relative;aspect-ratio:1672/941;width:min(100%,calc(100% * 1));max-height:100%;margin:auto;flex:none;isolation:isolate;overflow:hidden;background:#bce8ff;box-shadow:0 0 0 2px #fff0b9}
+@supports (width: min(10px, 10%)){#home .premium-home-artboard{width:min(100%, calc(100dvh * 1.50))}}
+#home .premium-home-picture{width:100%;height:100%;display:block;object-fit:fill;user-select:none;pointer-events:none}
+#home .premium-hotspot{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:transparent;border:0;padding:0;cursor:pointer;border-radius:25%;z-index:3;transition:filter .2s,box-shadow .2s,transform .12s}
+#home .premium-hotspot:hover{box-shadow:inset 0 0 0 3px #fff9aabb;filter:drop-shadow(0 0 12px #ffe270);background:#fff9b90b}
+#home .premium-hotspot:active{transform:scale(.96)}
+#home .premium-hotspot:focus-visible{outline:4px solid #fff3a2;outline-offset:-3px}
+#home .premium-quickmenu{position:absolute;right:1.3%;bottom:1.6%;z-index:4;border:2px solid #fff1a4;border-radius:25px;background:linear-gradient(#ce77ff,#8b3dbd);color:white;font-size:clamp(10px,1.4vw,15px);font-weight:900;padding:5px 12px;box-shadow:0 4px 0 #682d81,0 5px 13px #3b195d9c;text-shadow:0 1px #58315d}
+#home .premium-home-menu{position:absolute;z-index:7;inset:9% 18%;overflow:auto;border:5px solid #ffdc83;border-radius:25px;padding:clamp(12px,2vw,25px);background:linear-gradient(155deg,#fff5dcf5,#ffe0b9f5);color:#6d3c26;box-shadow:0 12px 40px #2d173fc4;text-align:center}
+#home .premium-home-menu[hidden]{display:none!important}
+#home .premium-menu-title{font-size:clamp(20px,3vw,31px);font-weight:1000;position:relative;color:#a14a2b;margin-bottom:12px}
+#home #homeMenuClose{position:absolute;right:0;top:-4px;border:2px solid #f4b574;border-radius:50%;background:white;color:#a34532;width:35px;height:35px;font-weight:900}
+#home .premium-menu-label{font-weight:900;display:block;margin-bottom:8px}
+#home .premium-name-row{display:flex;justify-content:center;align-items:center;gap:8px}
+#home #playerName{border:2px solid #e4ae69;border-radius:12px;padding:9px;min-width:0;width:min(260px,65%);font:inherit;font-weight:800;text-align:center}
+#home #savePlayerName,#home .premium-menu-grid button{border:2px solid #fff2b5;color:white;background:linear-gradient(#ffb24d,#ec7b2d);padding:9px 12px;border-radius:13px;font-weight:900;box-shadow:0 3px 0 #ab5b27}
+#home .premium-wallet{margin:13px auto;padding:9px;background:#fff1bb;border-radius:12px;font-weight:900;width:fit-content}
+#home .premium-menu-grid{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#home .premium-menu-grid button:nth-child(2){background:linear-gradient(#ee98db,#b454b0)}
+#home .premium-menu-grid button:nth-child(3){background:linear-gradient(#79cbe2,#368dbb)}
+#home .premium-menu-note{font-size:12px;margin:13px 0 0;color:#91654c}
+@media(max-width:650px){#home .premium-quickmenu{font-size:10px;padding:3px 7px;bottom:.5%}#home .premium-home-menu{inset:4% 5%;border-width:3px;padding:9px}#home .premium-menu-title{margin-bottom:4px}#home .premium-menu-label{margin-bottom:2px}#home #playerName{padding:5px}#home #savePlayerName,#home .premium-menu-grid button{padding:5px 7px;font-size:11px}#home .premium-wallet{margin:5px auto;font-size:11px;padding:4px}#home .premium-menu-note{font-size:10px;margin-top:5px}}
+</style></head>
 <body>
-<main class="shell" id="shell" aria-label="鼠除大作戰遊戲"><canvas id="game" width="960" height="660" aria-label="打地鼠遊戲畫面"></canvas>
-<div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button class="pill" id="pause" aria-label="暫停">Ⅱ</button></div>
-<div class="toast" id="toast"></div><div class="buffs" id="buffs" aria-live="polite"></div>
-<section class="overlay show" id="home"><div class="home-stage">
- <div class="home-top"><div class="home-world-tag">🌍 六大世界<br>⭐ 30 個關卡</div><h1>鼠除大作戰</h1><div class="home-subtitle">⭐ 魔法星星槌 ⭐</div></div>
- <div class="home-characters" aria-hidden="true"><img class="home-mole" src="assets/moles/heart/heart_07.png?build=48" alt=""><img class="home-mole" src="assets/moles/normal/normal_07.png?build=48" alt=""><img class="home-mole" src="assets/moles/boss/boss_07.png?build=48" alt=""></div>
- <div class="home-main"><button class="btn home-play" id="homeStart">▶ 開始遊戲</button>
- <div class="home-player-bar"><span>👑 玩家姓名</span><input id="playerName" maxlength="12" placeholder="輸入暱稱" autocomplete="nickname" aria-label="玩家姓名"><button id="savePlayerName">儲存 ✎</button><button class="leader-link" id="openLeaderboard">🏆 排行榜</button></div>
- <div class="home-secondary"><button class="btn secondary" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn home-shop-btn" id="openShop">🛍️ 槌子商店</button><button class="btn collection-home-btn" id="openCollection">🎀 收藏圖鑑</button><button class="btn green" id="endless">♾️ 無盡模式</button></div>
- <div class="home-tertiary"><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><button class="btn secondary" id="openGuide">📖 地鼠教學</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div>
- <span class="note" style="color:#fffde9;text-shadow:0 2px 3px #3b2933; font-weight:900">V4.8 · 角色、金幣與排行榜儲存在此瀏覽器</span>
- </div></div></section>
-<section class="overlay" id="leaderboard" aria-label="排行榜"><div class="panel rank-panel"><h2>🏆 鼠除英雄排行榜</h2><p class="sub" id="rankCurrent">玩家：小玩家</p><div class="rank-mode"><button class="active" data-rank-mode="level">🗺️ 闖關排行</button><button data-rank-mode="endless">♾️ 無盡排行</button></div><div class="rank-scroll"><table class="rank-table"><thead><tr><th>名次</th><th>玩家</th><th>關卡／模式</th><th>分數</th></tr></thead><tbody id="rankRows"></tbody></table><div id="rankEmpty" class="rank-empty" hidden>還沒有遊玩紀錄，快來挑戰第一名！</div></div><p class="note">這是同一部裝置、同一個瀏覽器的本機排行榜；跨玩家、跨裝置的全球排行榜需要另外連接雲端資料庫。</p><div class="buttons"><button id="rankBack" class="btn secondary">🏠 返回首頁</button></div></div></section>
+<main aria-label="鼠除大作戰遊戲" class="shell" id="shell"><canvas aria-label="打地鼠遊戲畫面" height="660" id="game" width="960"></canvas>
+<div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button aria-label="暫停" class="pill" id="pause">Ⅱ</button></div>
+<div class="toast" id="toast"></div><div aria-live="polite" class="buffs" id="buffs"></div>
+<section class="overlay show" id="home"><div aria-label="鼠除大作戰夢幻首頁" class="premium-home-artboard">
+<img alt="鼠除大作戰精緻手遊主畫面" class="premium-home-picture" draggable="false" src="assets/ui/home_reference.png?v=49"/>
+<button aria-label="開始遊戲" class="premium-hotspot" id="homeStart" style="--x:33%;--y:64%;--w:34%;--h:17%" title="開始遊戲"></button>
+<button aria-label="選擇關卡" class="premium-hotspot" id="chooseLevel" style="--x:18%;--y:83%;--w:20%;--h:13%" title="選擇關卡"></button>
+<button aria-label="槌子商店" class="premium-hotspot" id="openShop" style="--x:39%;--y:83%;--w:20%;--h:13%" title="槌子商店"></button>
+<button aria-label="無盡模式" class="premium-hotspot" id="endless" style="--x:60%;--y:83%;--w:20%;--h:13%" title="無盡模式"></button>
+<button aria-label="玩家與設定" class="premium-hotspot" id="homeMenuOpen" style="--x:0.6%;--y:83%;--w:7.3%;--h:13%" title="玩家與設定"></button>
+<button aria-label="音效開關" class="premium-hotspot" id="audioBtn" style="--x:8%;--y:83%;--w:7%;--h:13%" title="音效開關"></button>
+<button aria-label="玩家姓名、排行榜與收藏" class="premium-quickmenu" id="homeMenuQuick" title="玩家與收藏">🏆 玩家・收藏</button>
+<div class="premium-home-menu" hidden="" id="premiumHomeMenu">
+<div class="premium-menu-title">👑 玩家與收藏 <button aria-label="關閉選單" id="homeMenuClose" type="button">✕</button></div>
+<label class="premium-menu-label" for="playerName">玩家姓名</label>
+<div class="premium-name-row"><input autocomplete="nickname" id="playerName" maxlength="12" placeholder="輸入玩家暱稱"/><button id="savePlayerName" type="button">儲存</button></div>
+<div class="premium-wallet" id="homeWallet">🪙 金幣／🎀 收藏</div>
+<div class="premium-menu-grid">
+<button id="openLeaderboard" type="button">🏆 排行榜</button>
+<button id="openCollection" type="button">🎁 收藏圖鑑</button>
+<button id="openGuide" type="button">📖 地鼠教學</button>
+</div>
+<p class="premium-menu-note">玩家名稱、排行與收藏目前儲存在這個瀏覽器。</p>
+</div>
+</div></section>
+<section aria-label="排行榜" class="overlay" id="leaderboard"><div class="panel rank-panel"><h2>🏆 鼠除英雄排行榜</h2><p class="sub" id="rankCurrent">玩家：小玩家</p><div class="rank-mode"><button class="active" data-rank-mode="level">🗺️ 闖關排行</button><button data-rank-mode="endless">♾️ 無盡排行</button></div><div class="rank-scroll"><table class="rank-table"><thead><tr><th>名次</th><th>玩家</th><th>關卡／模式</th><th>分數</th></tr></thead><tbody id="rankRows"></tbody></table><div class="rank-empty" hidden="" id="rankEmpty">還沒有遊玩紀錄，快來挑戰第一名！</div></div><p class="note">這是同一部裝置、同一個瀏覽器的本機排行榜；跨玩家、跨裝置的全球排行榜需要另外連接雲端資料庫。</p><div class="buttons"><button class="btn secondary" id="rankBack">🏠 返回首頁</button></div></div></section>
 <section class="overlay" id="shop"><div class="panel shop-panel"><h2>🛍️ 魔法槌商店</h2><p class="shop-lead">收集可愛槌子，購買後永久解鎖！全是外觀造型，不影響分數。</p><div class="shop-wallet" id="shopWallet">🪙 0 金幣</div><div class="shop-grid" id="shopGrid"></div><p class="note">購買及裝備紀錄會儲存在目前瀏覽器；清除網站資料可能使紀錄消失。</p><div class="buttons"><button class="btn secondary" id="shopBack">🏠 返回首頁</button></div></div></section>
-
-<section class="overlay collection-layer" id="collection" aria-label="魔法收藏室"><div class="panel collection-panel">
- <div class="collection-kicker">✦ MAGICAL COLLECTION ✦</div><h2>🎀 魔法收藏室</h2>
- <p class="collection-lead">打開寶箱得到的收藏禮物，蒐集可愛徽章與限定造型！</p>
- <div class="collection-top"><span id="collectionCount">已收集 0 / 12</span><span id="collectionWallet">🎁 可開啟 0 份禮物</span></div>
- <div class="collection-progress"><div id="collectionProgress"></div></div>
- <div class="collection-tabs" id="collectionTabs"><button data-rarity="all" class="active">全部</button><button data-rarity="common">普通</button><button data-rarity="rare">稀有</button><button data-rarity="legendary">傳說</button></div>
- <div class="collection-grid" id="collectionGrid"></div>
- <div class="buttons"><button class="btn collection-open-btn" id="collectionOpen">🎁 開啟收藏禮物</button><button class="btn secondary" id="collectionBack">🏠 返回首頁</button></div>
- <p class="note">開箱後會永久紀錄收藏；重複獎勵會轉換成金幣。紀錄儲存在此瀏覽器。</p>
- </div>
- <div class="collection-reveal" id="collectionReveal" hidden aria-live="polite" role="dialog" aria-label="收藏禮物開箱結果">
-  <div class="reveal-halo"></div><div class="reveal-sparkles">✦ ✨ ★ ✧ ✦</div>
-  <div class="reveal-box" id="revealBox">🎁</div>
-  <div class="reveal-item" id="revealItem" hidden>💎</div>
-  <div class="reveal-name" id="revealName">神祕收藏</div><div class="reveal-rarity" id="revealRarity">稀有</div>
-  <button id="revealClose" class="btn green" hidden>收下收藏 ✨</button>
- </div>
+<section aria-label="魔法收藏室" class="overlay collection-layer" id="collection"><div class="panel collection-panel">
+<div class="collection-kicker">✦ MAGICAL COLLECTION ✦</div><h2>🎀 魔法收藏室</h2>
+<p class="collection-lead">打開寶箱得到的收藏禮物，蒐集可愛徽章與限定造型！</p>
+<div class="collection-top"><span id="collectionCount">已收集 0 / 12</span><span id="collectionWallet">🎁 可開啟 0 份禮物</span></div>
+<div class="collection-progress"><div id="collectionProgress"></div></div>
+<div class="collection-tabs" id="collectionTabs"><button class="active" data-rarity="all">全部</button><button data-rarity="common">普通</button><button data-rarity="rare">稀有</button><button data-rarity="legendary">傳說</button></div>
+<div class="collection-grid" id="collectionGrid"></div>
+<div class="buttons"><button class="btn collection-open-btn" id="collectionOpen">🎁 開啟收藏禮物</button><button class="btn secondary" id="collectionBack">🏠 返回首頁</button></div>
+<p class="note">開箱後會永久紀錄收藏；重複獎勵會轉換成金幣。紀錄儲存在此瀏覽器。</p>
+</div>
+<div aria-label="收藏禮物開箱結果" aria-live="polite" class="collection-reveal" hidden="" id="collectionReveal" role="dialog">
+<div class="reveal-halo"></div><div class="reveal-sparkles">✦ ✨ ★ ✧ ✦</div>
+<div class="reveal-box" id="revealBox">🎁</div>
+<div class="reveal-item" hidden="" id="revealItem">💎</div>
+<div class="reveal-name" id="revealName">神祕收藏</div><div class="reveal-rarity" id="revealRarity">稀有</div>
+<button class="btn green" hidden="" id="revealClose">收下收藏 ✨</button>
+</div>
 </section>
-<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button data-diff="easy" class="selected">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back>↩ 回首頁</button></div></div></section>
-<section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><p id="recordNotice" class="note"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
+<section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button class="selected" data-diff="easy">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back="">↩ 回首頁</button></div></div></section>
+<section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><p class="note" id="recordNotice"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
 <section class="overlay" id="paused"><div class="panel"><h2>⏸ 遊戲暫停</h2><p>魔法星星槌準備好了嗎？</p><div class="buttons"><button class="btn green" id="resume">▶ 繼續遊戲</button><button class="btn secondary" id="quit">🏠 返回首頁</button></div></div></section>
-<section class="overlay tutorial-layer" id="tutorial" aria-label="新地鼠登場教學" aria-live="polite"><div class="tutorial-panel">
+<section aria-label="新地鼠登場教學" aria-live="polite" class="overlay tutorial-layer" id="tutorial"><div class="tutorial-panel">
 <div class="tutorial-kicker" id="tutorialKicker">✨ 新朋友登場！</div><h2 id="tutorialTitle">認識新地鼠</h2>
-<div class="tutorial-stage"><div class="tutorial-ground"></div><img class="tutorial-sprite" id="tutorialSprite" alt="新地鼠動畫"><div class="tutorial-hammer" id="tutorialHammer" aria-hidden="true">🔨</div><div class="tutorial-no" id="tutorialNo" aria-hidden="true" hidden>🚫</div><div class="tutorial-flash" id="tutorialFlash" aria-hidden="true">啪！</div></div>
+<div class="tutorial-stage"><div class="tutorial-ground"></div><img alt="新地鼠動畫" class="tutorial-sprite" id="tutorialSprite"/><div aria-hidden="true" class="tutorial-hammer" id="tutorialHammer">🔨</div><div aria-hidden="true" class="tutorial-no" hidden="" id="tutorialNo">🚫</div><div aria-hidden="true" class="tutorial-flash" id="tutorialFlash">啪！</div></div>
 <div class="tutorial-badge" id="tutorialBadge">⭐ 擊中得分</div><p class="tutorial-desc" id="tutorialDesc"></p>
 <div class="tutorial-actions"><button class="btn green" id="tutorialNext">▶ 開始挑戰</button><button class="btn secondary" id="tutorialReplay">↻ 重播示範</button></div>
 <div class="tutorial-progress" id="tutorialProgress">教學不會消耗遊戲時間</div>
 </div></section>
-<section class="overlay mission-layer" id="missionBrief" aria-label="本關過關目標" aria-live="polite"><div class="mission-panel">
+<section aria-label="本關過關目標" aria-live="polite" class="overlay mission-layer" id="missionBrief"><div class="mission-panel">
 <div class="tutorial-kicker">🎯 挑戰開始前</div>
 <div class="mission-title" id="briefTitle">第 1 關｜過關目標</div>
 <div class="mission-world" id="briefWorld"></div>
-<div class="mission-icon" id="briefIcon" aria-hidden="true">⭐</div>
+<div aria-hidden="true" class="mission-icon" id="briefIcon">⭐</div>
 <div class="mission-target" id="briefTarget"></div>
 <p class="mission-explain" id="briefExplain"></p>
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
@@ -845,5 +883,19 @@ canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.get
 initPlayer();$('homeStart').onclick=()=>{if(savePlayer(false))openLevels()};$('savePlayerName').onclick=()=>savePlayer();$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter'){savePlayer();$('playerName').blur()}});$('openLeaderboard').onclick=()=>{savePlayer(false);openLeaderboard()};$('rankBack').onclick=()=>setScreen('home');document.querySelectorAll('[data-rank-mode]').forEach(b=>b.onclick=()=>{rankMode=b.dataset.rankMode;renderLeaderboard()});updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openCollection').onclick=openCollection;$('collectionBack').onclick=()=>setScreen('home');$('collectionOpen').onclick=openCollectibleGift;$('revealClose').onclick=closeCollectionReveal;document.querySelectorAll('#collectionTabs button').forEach(b=>b.onclick=()=>{collectionFilter=b.dataset.rarity;renderCollection()});$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
 requestAnimationFrame(frame);
 </script>
-</body>
+<script>
+// V4.9 homepage extra menu; preserve all existing V4.8 business logic and event IDs.
+(()=>{
+  const menu=document.getElementById('premiumHomeMenu');
+  const open=()=>{menu.hidden=false;};
+  const close=()=>{menu.hidden=true;};
+  document.getElementById('homeMenuOpen').addEventListener('click',open);
+  document.getElementById('homeMenuQuick').addEventListener('click',open);
+  document.getElementById('homeMenuClose').addEventListener('click',close);
+  ['openLeaderboard','openCollection','openGuide'].forEach(id=>{
+    document.getElementById(id).addEventListener('click',close);
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+})();
+</script></body>
 </html>
