@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.6-boss-hp-progressive-goals-20261129"><title>鼠除大作戰 V4.6｜國王血量・漸進挑戰版</title>
+<meta name="theme-color" content="#f7bc74"><meta name="game-build" content="V4.8-animated-home-leaderboard-20261129"><title>鼠除大作戰 V4.8｜動畫首頁・玩家姓名・收藏・排行榜</title>
 <style>
 :root{font-family:'Trebuchet MS','Noto Sans TC','Microsoft JhengHei',sans-serif;color:#56321f;background:#fce5c6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,#fff7d1,#f5c5a0 65%,#ddaa82);display:flex;justify-content:center;align-items:center;padding:12px}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:focus-visible{outline:3px solid white;outline-offset:3px}.shell{position:relative;width:min(100%,1000px);aspect-ratio:960/660;min-height:400px;max-height:calc(100dvh - 24px);overflow:hidden;border-radius:25px;border:6px solid #fff4cc;box-shadow:0 20px 65px #84512b66, inset 0 0 0 3px #c9804b;background:#83ce96;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;top:13px;left:16px;right:16px;display:none;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}.hud.show{display:flex}.pill{background:linear-gradient(#85502d,#58351f);border:3px solid #ffc96c;box-shadow:0 4px 0 #543216,0 6px 11px #4327125e;border-radius:16px;color:#fff5ce;padding:5px 13px;text-align:center;font-size:clamp(11px,1.65vw,17px);font-weight:900;white-space:nowrap;text-shadow:1px 2px 1px #362011}.pill strong{font-size:1.24em;color:#ffe561}.hud button{pointer-events:auto;min-width:49px}.overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:17px;background:linear-gradient(#fff0cf44,#4c2c3366);overflow-y:auto}.overlay.show{display:flex}.panel{width:min(670px,98%);max-height:100%;overflow-y:auto;text-align:center;background:linear-gradient(150deg,#fff9df,#ffe1ad);border:5px solid #fff9d5;border-radius:28px;box-shadow:0 12px 0 #b57347,0 19px 36px #502d2380;padding:clamp(13px,2.5vw,25px)}h1{margin:0;font-size:clamp(30px,6vw,58px);color:#ef703e;-webkit-text-stroke:1.5px #923f2b;text-shadow:2px 4px #ffe87d,4px 6px #b35032;line-height:1.2}h2{font-size:clamp(22px,3.6vw,35px);margin:0 0 8px;color:#984c2e}p{margin:8px 0 15px;line-height:1.5}.sub{font-weight:800;color:#a66d46}.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:15px 0}.btn{color:white;font-weight:900;font-size:clamp(15px,2vw,20px);padding:12px 21px;border-radius:17px;background:linear-gradient(#ffb23f,#f07631);border:3px solid #fff2c2;box-shadow:0 5px 0 #b85e34,0 7px 9px #6b422b55;text-shadow:1px 2px #a04f2c}.btn.secondary{background:linear-gradient(#94d5ec,#358bbf);box-shadow:0 5px 0 #33728c}.btn.green{background:linear-gradient(#b1d875,#55a95d);box-shadow:0 5px 0 #467e43}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b85e34}.btn[disabled]{opacity:.5;filter:grayscale(.7);cursor:not-allowed}.difficulty{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.difficulty button{background:#fff6de;border:2px solid #dab079;padding:9px 16px;border-radius:12px;color:#8c603d;font-weight:900}.difficulty button.selected{background:#f9a848;border-color:#ae5836;color:white}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:520px;margin:12px auto}.map button{border:2px solid #f0c182;background:#fff8d8;border-radius:14px;padding:8px 2px;min-height:52px;font-weight:900;color:#93522d}.map button.current{background:#ffe18c;box-shadow:inset 0 0 0 2px #e69e3a}.map button.locked{filter:grayscale(.8);opacity:.45}.map small{display:block;font-size:10px}.note{font-size:13px;color:#9b714e}.statline{font-size:19px;font-weight:900;color:#8e502e;margin:12px 0}.stars{font-size:45px;color:#e7a82a;text-shadow:0 2px #ad6228}.toast{position:absolute;top:83px;left:50%;transform:translateX(-50%);background:#fff7dbee;border:3px solid #e9aa63;border-radius:14px;padding:7px 14px;color:#87472a;font-weight:900;text-align:center;display:none;pointer-events:none;z-index:3}.toast.show{display:block}.footer{position:fixed;bottom:0;color:#805537;font-size:11px;opacity:.75;pointer-events:none}@media(max-width:680px){body{padding:0;background:#eec49f}.shell{width:100vw;height:100dvh;max-height:none;min-height:0;border-width:0;border-radius:0;aspect-ratio:auto}.hud{left:5px;right:5px;top:7px;gap:3px}.pill{font-size:11px;padding:6px 5px;border-width:2px;border-radius:11px}.hud button{min-width:37px}.overlay{padding:7px}.panel{padding:14px 8px;border-radius:20px}.map{gap:4px}.map button{min-height:42px}.footer{display:none}}
 
@@ -51,16 +51,82 @@
 @keyframes tutFlash{0%,35%,75%,100%{opacity:0;transform:translate(-50%,-50%) scale(.5)}48%,60%{opacity:1;transform:translate(-50%,-50%) scale(1.22)}}
 @media(max-height:650px){.tutorial-stage{height:130px}.tutorial-sprite{width:124px;height:124px}.tutorial-hammer{font-size:44px}.tutorial-panel{padding:7px}}
 @media(prefers-reduced-motion:reduce){.tutorial-sprite,.tutorial-hammer,.tutorial-no,.tutorial-flash{animation:none}}
+
+/* V4.7: animated collection room, no extra PNGs required */
+.collection-home-btn{background:linear-gradient(140deg,#b788ee,#7a54c6)!important;box-shadow:0 5px 0 #6343a0!important}
+.collection-layer{z-index:9;background:radial-gradient(circle at 50% 20%,#ffeed1be,#55416de0)}
+.collection-panel{width:min(760px,99%);animation:collectionIn .47s cubic-bezier(.2,1.3,.25,1) both;position:relative;overflow-y:auto;background:linear-gradient(165deg,#fff8e4,#ffebf1 65%,#e4e3ff);border:4px solid #fff5d3;box-shadow:0 12px 0 #9e76af,0 18px 40px #4530516e}
+.collection-kicker{letter-spacing:.2em;font-size:10px;font-weight:900;color:#bc77bd}.collection-lead{font-size:14px;font-weight:800;color:#8a6275}
+.collection-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:7px;font-size:14px;font-weight:900;color:#8a4a78;margin:8px 0}
+.collection-progress{height:12px;border-radius:30px;background:#ffffff;box-shadow:inset 0 2px 5px #9b69834d;overflow:hidden;margin-bottom:10px}
+.collection-progress>div{height:100%;width:0;background:linear-gradient(90deg,#ff99c4,#bba0fb,#f7da77);border-radius:30px;transition:width .5s}
+.collection-tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px 0 13px}.collection-tabs button{border-radius:18px;padding:7px 12px;border:2px solid #e6cbdc;color:#945c7e;background:#fff9fb;font-weight:900;font-size:13px}.collection-tabs button.active{background:#a678dc;color:white;border-color:#8351b3}
+.collection-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.collection-card{min-width:0;position:relative;background:#fffdf5;border:3px solid #f0d8bb;border-radius:17px;padding:8px 5px;box-shadow:0 4px 0 #d6bbba;text-align:center;animation:cardIn .42s ease both}.collection-card[data-rarity="rare"]{border-color:#a4c8ff;background:linear-gradient(#fbffff,#e8f3ff)}.collection-card[data-rarity="legendary"]{border-color:#facd6b;background:linear-gradient(145deg,#fff8df,#fff0fa)}.collection-card.locked{filter:saturate(.5);background:#f0edf4;border-color:#ddd8e7}.collection-icon{font-size:clamp(30px,4.7vw,53px);line-height:1.35;filter:drop-shadow(0 4px 3px #6c3f6c30);animation:floatTreasure 2.7s ease-in-out infinite}.collection-card.locked .collection-icon{filter:grayscale(1);opacity:.56}.collection-name{font-size:12px;font-weight:900;color:#754b58;min-height:34px;display:flex;align-items:center;justify-content:center}.collection-tag{font-size:11px;font-weight:900;color:#986c7e}.collection-card.locked .collection-name{color:#9c94a4}.collection-open-btn{background:linear-gradient(#f9bd62,#e98d60)!important}.collection-open-btn:disabled{opacity:.5;cursor:not-allowed}
+.collection-reveal{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:10px;background:radial-gradient(circle at center,#ffe7b5 0%,#f6cbe9 64%,#8c77bd 100%);border-radius:26px;overflow:hidden;animation:collectionIn .24s ease both}.collection-reveal[hidden],.reveal-item[hidden],#revealClose[hidden]{display:none}.reveal-halo{position:absolute;width:340px;height:340px;border-radius:50%;background:repeating-conic-gradient(#ffffffa0 0deg 12deg,#ffffff00 12deg 30deg);animation:haloSpin 10s linear infinite}.reveal-sparkles{position:relative;letter-spacing:24px;font-size:28px;color:#fff9b6;text-shadow:0 2px #ac6c95;animation:sparkle 1s ease-in-out infinite alternate}.reveal-box{position:relative;font-size:94px;filter:drop-shadow(0 7px 7px #6a455b6b);animation:boxShake .5s ease-in-out infinite}.reveal-item{position:relative;font-size:94px;filter:drop-shadow(0 7px 7px #6a455b6b);animation:itemReveal .58s cubic-bezier(.15,1.6,.4,1) both}.reveal-name{position:relative;font-size:25px;color:#7d3d71;font-weight:1000;text-shadow:0 1px #fff}.reveal-rarity{position:relative;font-weight:1000;color:#925d94}.collection-reveal .btn{position:relative}
+@keyframes collectionIn{from{opacity:0;transform:translateY(28px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.93)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes floatTreasure{50%{transform:translateY(-5px)}}@keyframes haloSpin{to{transform:rotate(360deg)}}@keyframes sparkle{to{transform:scale(1.12);opacity:.6}}@keyframes boxShake{25%{transform:rotate(7deg)}75%{transform:rotate(-7deg)}}@keyframes itemReveal{from{opacity:0;transform:scale(.2) rotate(-25deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@media(max-width:580px){.collection-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.collection-card{padding:6px 3px}.collection-name{font-size:10px;min-height:29px}.collection-tag{font-size:10px}.collection-panel{padding:12px 7px}.reveal-halo{width:260px;height:260px}}
+@media(prefers-reduced-motion:reduce){.collection-panel,.collection-card,.collection-icon,.collection-reveal,.reveal-box,.reveal-item,.reveal-halo,.reveal-sparkles{animation:none}}
+
+/* V4.8 animated fantasy title screen and local leaderboard */
+#home{z-index:6;background:radial-gradient(circle at 50% 45%,#ffeea84d,#1439507d);padding:8px}
+#home .home-stage{position:relative;width:100%;height:100%;max-height:100%;border-radius:20px;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:clamp(8px,1.6vw,18px);background:linear-gradient(#2a4c7230,#243d287a),url('assets/backgrounds/fairytale.jpg?home=48') center/cover no-repeat;box-shadow:inset 0 0 0 3px #fff2bb99}
+.home-stage::before{content:'✦　 ✧　 ✨　 ★　 ✦　 ✨　 ✧　✦';position:absolute;top:8%;left:0;right:0;text-align:center;color:#fff3ae;letter-spacing:1.8vw;font-size:clamp(16px,3vw,30px);animation:homeTwinkle 2.4s ease-in-out infinite alternate;pointer-events:none}
+.home-top{position:relative;z-index:2;text-align:center;width:100%}.home-top h1{font-size:clamp(32px,6.7vw,72px);line-height:1.05;color:#ffd550;-webkit-text-stroke:clamp(1px,.25vw,3px) #863a24;text-shadow:0 3px #fff9ce,0 7px #a9481c,0 10px 14px #291e22b0;animation:homeTitle 3.1s ease-in-out infinite}
+.home-subtitle{display:inline-block;margin:6px auto;padding:5px 20px;border-radius:30px;background:linear-gradient(130deg,#f8b2ff,#c656ba);border:3px solid #ffe6a7;box-shadow:0 4px 0 #74336d;color:#fff;font-weight:1000;font-size:clamp(12px,2.4vw,23px);text-shadow:1px 2px #782f77}
+.home-world-tag{position:absolute;right:12px;top:14px;transform:rotate(3deg);padding:7px 10px;color:#fff6ce;background:linear-gradient(#95592e,#5b3529);border:3px solid #eec179;border-radius:12px;font-size:clamp(10px,1.4vw,15px);font-weight:1000;box-shadow:0 4px #54311b}
+.home-characters{position:relative;z-index:1;display:flex;align-items:end;justify-content:space-between;width:min(610px,92%);height:clamp(76px,22vh,180px);margin:0 auto;pointer-events:none}
+.home-mole{width:clamp(78px,17vw,175px);height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 7px 5px #4c242e88);animation:homeBob 2.3s ease-in-out infinite alternate}.home-mole:nth-child(2){width:clamp(110px,22vw,210px);animation-delay:-.7s}.home-mole:nth-child(3){animation-delay:-1.2s}
+.home-main{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;width:min(690px,100%)}.home-main .btn{transition:filter .18s,transform .18s}.home-main .btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.home-play{font-size:clamp(20px,3.5vw,31px);padding:12px clamp(34px,8vw,90px);background:linear-gradient(#fff679,#ffc22f 45%,#ee711a)!important;box-shadow:0 6px 0 #a94b1f,0 8px 14px #5c272488!important;border:4px solid #fff5b6;border-radius:27px;animation:playPulse 2.2s ease-in-out infinite}
+.home-player-bar{background:#fff8e9eb;border:3px solid #ffe1a2;border-radius:19px;display:flex;align-items:center;justify-content:center;gap:8px;padding:5px 9px;flex-wrap:wrap;box-shadow:0 4px 12px #462f325a;font-size:clamp(12px,1.8vw,16px);font-weight:900;color:#793f43}
+.home-player-bar input{font:inherit;min-width:0;width:clamp(90px,17vw,156px);color:#643d25;border-radius:10px;border:2px solid #e1b477;padding:6px 8px;text-align:center;background:white}
+.home-player-bar button{border-radius:10px;background:#f3a647;color:#fff;border:2px solid #fff3b8;font-weight:900;padding:6px 11px;box-shadow:0 3px #a8662e}
+.home-player-bar .leader-link{background:linear-gradient(#de8aff,#a14cca);box-shadow:0 3px #79409a}
+.home-secondary{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}.home-secondary .btn{padding:8px 12px;font-size:clamp(11px,1.8vw,17px);border-width:2px;border-radius:14px}
+.home-tertiary{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}.home-tertiary .btn{font-size:clamp(10px,1.5vw,13px);padding:5px 10px;border-radius:13px}.home-tertiary .home-wallet{margin:0;font-size:clamp(10px,1.5vw,13px);padding:6px 9px}
+#leaderboard{z-index:14;background:linear-gradient(135deg,#202a52d9,#5b2c68df)}.rank-panel{width:min(700px,99%);background:linear-gradient(160deg,#fffbe0,#ffe8cb 65%,#edd8ff);border:5px solid #fff5c0;box-shadow:0 12px 0 #9d6d8e,0 20px 42px #362b3dbb}.rank-table{width:100%;border-collapse:separate;border-spacing:0 5px;font-weight:800;font-size:clamp(12px,2vw,17px);color:#764459}.rank-table th{color:#88572e;font-size:.9em}.rank-table td{background:#fffdf5;padding:9px 6px}.rank-table td:first-child{border-radius:12px 0 0 12px}.rank-table td:last-child{border-radius:0 12px 12px 0}.rank-table tr.me td{background:#fff2ad}.rank-table th:nth-child(2),.rank-table td:nth-child(2){text-align:left}.rank-mode{display:flex;justify-content:center;gap:10px;margin:10px 0}.rank-mode button{border:2px solid #d6adda;border-radius:15px;padding:7px 14px;background:#fff4ff;color:#985ba6;font-weight:900}.rank-mode button.active{background:#b878d8;color:white}.rank-scroll{max-height:min(350px,46vh);overflow:auto}.rank-empty{padding:30px 12px;font-weight:800;color:#906986}
+@keyframes homeBob{50%{transform:translateY(-12px) rotate(3deg)}}@keyframes homeTitle{50%{transform:scale(1.024)}}@keyframes homeTwinkle{to{opacity:.45;transform:translateY(8px)}}@keyframes playPulse{50%{filter:brightness(1.12);transform:scale(1.035)}}
+@media(max-width:680px){#home{padding:0}#home .home-stage{border-radius:0;padding:10px 5px;justify-content:space-around}.home-characters{height:clamp(90px,21vh,180px)}.home-world-tag{top:5px;right:5px;padding:4px 6px;font-size:10px}.home-play{padding:10px 26px}.home-secondary{gap:4px}.home-secondary .btn{padding:7px 9px}.home-subtitle{margin:3px auto}.home-main{gap:6px}.home-top h1{font-size:clamp(36px,9vw,60px)}}
+@media(max-height:650px){.home-characters{height:95px}.home-top h1{font-size:38px}.home-secondary .btn{padding:5px 8px}.home-main{gap:3px}.home-play{padding:7px 25px}.home-subtitle{padding:2px 10px}}
+@media(prefers-reduced-motion:reduce){.home-stage::before,.home-mole,.home-play,.home-top h1{animation:none}}
 </style>
 </head>
 <body>
 <main class="shell" id="shell" aria-label="鼠除大作戰遊戲"><canvas id="game" width="960" height="660" aria-label="打地鼠遊戲畫面"></canvas>
 <div class="hud" id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">⏰ <span id="timer">60</span>s</div><div class="pill">🔥 <span id="combo">0</span> Combo</div><div class="pill">🎯 <span id="objective">0/0</span></div><button class="pill" id="pause" aria-label="暫停">Ⅱ</button></div>
 <div class="toast" id="toast"></div><div class="buffs" id="buffs" aria-live="polite"></div>
-<section class="overlay show" id="home"><div class="panel"><div class="home-hero">🌟🐹✨</div><h1>鼠除大作戰</h1><p class="sub">魔法星星槌 · 六大世界 · 30個關卡 · 神祕寶箱</p><p class="note" style="margin:2px 0 5px;font-weight:900;color:#a04d2e">目前版本：V4.6｜每關目標提示・新地鼠教學・六大世界・魔法槌商店（2026-11-29）</p><p>敲地鼠拿分數！黃金地鼠 <b>+5</b>、炸彈地鼠 <b>-3</b>、愛心地鼠 <b>+3秒</b><br>連續敲中可獲得 Combo 加成，20 連擊進入 FEVER！<br>🎁 寶箱有隨機獎勵｜🌈 彩虹地鼠很稀有｜💣 爆炸只扣 3 分</p><div class="buttons"><button class="btn" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn secondary" id="endless">♾️ 無盡模式</button><button class="btn home-shop-btn" id="openShop">🛍️ 魔法槌商店</button></div><p class="note">手機觸控與滑鼠都可以遊玩 · 敲擊有音效 · 支援裝置才會震動</p><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><div class="buttons"><button class="btn secondary" id="openGuide">📖 地鼠教學圖鑑</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div></div></section>
+<section class="overlay show" id="home"><div class="home-stage">
+ <div class="home-top"><div class="home-world-tag">🌍 六大世界<br>⭐ 30 個關卡</div><h1>鼠除大作戰</h1><div class="home-subtitle">⭐ 魔法星星槌 ⭐</div></div>
+ <div class="home-characters" aria-hidden="true"><img class="home-mole" src="assets/moles/heart/heart_07.png?build=48" alt=""><img class="home-mole" src="assets/moles/normal/normal_07.png?build=48" alt=""><img class="home-mole" src="assets/moles/boss/boss_07.png?build=48" alt=""></div>
+ <div class="home-main"><button class="btn home-play" id="homeStart">▶ 開始遊戲</button>
+ <div class="home-player-bar"><span>👑 玩家姓名</span><input id="playerName" maxlength="12" placeholder="輸入暱稱" autocomplete="nickname" aria-label="玩家姓名"><button id="savePlayerName">儲存 ✎</button><button class="leader-link" id="openLeaderboard">🏆 排行榜</button></div>
+ <div class="home-secondary"><button class="btn secondary" id="chooseLevel">🗺️ 選擇關卡</button><button class="btn home-shop-btn" id="openShop">🛍️ 槌子商店</button><button class="btn collection-home-btn" id="openCollection">🎀 收藏圖鑑</button><button class="btn green" id="endless">♾️ 無盡模式</button></div>
+ <div class="home-tertiary"><p id="homeWallet" class="home-wallet">🪙 0 金幣　🎀 0 收藏禮物</p><button class="btn secondary" id="openGuide">📖 地鼠教學</button><button class="btn green" id="audioBtn">🔊 音效開啟</button></div>
+ <span class="note" style="color:#fffde9;text-shadow:0 2px 3px #3b2933; font-weight:900">V4.8 · 角色、金幣與排行榜儲存在此瀏覽器</span>
+ </div></div></section>
+<section class="overlay" id="leaderboard" aria-label="排行榜"><div class="panel rank-panel"><h2>🏆 鼠除英雄排行榜</h2><p class="sub" id="rankCurrent">玩家：小玩家</p><div class="rank-mode"><button class="active" data-rank-mode="level">🗺️ 闖關排行</button><button data-rank-mode="endless">♾️ 無盡排行</button></div><div class="rank-scroll"><table class="rank-table"><thead><tr><th>名次</th><th>玩家</th><th>關卡／模式</th><th>分數</th></tr></thead><tbody id="rankRows"></tbody></table><div id="rankEmpty" class="rank-empty" hidden>還沒有遊玩紀錄，快來挑戰第一名！</div></div><p class="note">這是同一部裝置、同一個瀏覽器的本機排行榜；跨玩家、跨裝置的全球排行榜需要另外連接雲端資料庫。</p><div class="buttons"><button id="rankBack" class="btn secondary">🏠 返回首頁</button></div></div></section>
 <section class="overlay" id="shop"><div class="panel shop-panel"><h2>🛍️ 魔法槌商店</h2><p class="shop-lead">收集可愛槌子，購買後永久解鎖！全是外觀造型，不影響分數。</p><div class="shop-wallet" id="shopWallet">🪙 0 金幣</div><div class="shop-grid" id="shopGrid"></div><p class="note">購買及裝備紀錄會儲存在目前瀏覽器；清除網站資料可能使紀錄消失。</p><div class="buttons"><button class="btn secondary" id="shopBack">🏠 返回首頁</button></div></div></section>
+
+<section class="overlay collection-layer" id="collection" aria-label="魔法收藏室"><div class="panel collection-panel">
+ <div class="collection-kicker">✦ MAGICAL COLLECTION ✦</div><h2>🎀 魔法收藏室</h2>
+ <p class="collection-lead">打開寶箱得到的收藏禮物，蒐集可愛徽章與限定造型！</p>
+ <div class="collection-top"><span id="collectionCount">已收集 0 / 12</span><span id="collectionWallet">🎁 可開啟 0 份禮物</span></div>
+ <div class="collection-progress"><div id="collectionProgress"></div></div>
+ <div class="collection-tabs" id="collectionTabs"><button data-rarity="all" class="active">全部</button><button data-rarity="common">普通</button><button data-rarity="rare">稀有</button><button data-rarity="legendary">傳說</button></div>
+ <div class="collection-grid" id="collectionGrid"></div>
+ <div class="buttons"><button class="btn collection-open-btn" id="collectionOpen">🎁 開啟收藏禮物</button><button class="btn secondary" id="collectionBack">🏠 返回首頁</button></div>
+ <p class="note">開箱後會永久紀錄收藏；重複獎勵會轉換成金幣。紀錄儲存在此瀏覽器。</p>
+ </div>
+ <div class="collection-reveal" id="collectionReveal" hidden aria-live="polite" role="dialog" aria-label="收藏禮物開箱結果">
+  <div class="reveal-halo"></div><div class="reveal-sparkles">✦ ✨ ★ ✧ ✦</div>
+  <div class="reveal-box" id="revealBox">🎁</div>
+  <div class="reveal-item" id="revealItem" hidden>💎</div>
+  <div class="reveal-name" id="revealName">神祕收藏</div><div class="reveal-rarity" id="revealRarity">稀有</div>
+  <button id="revealClose" class="btn green" hidden>收下收藏 ✨</button>
+ </div>
+</section>
 <section class="overlay" id="levels"><div class="panel"><h2>🗺️ 關卡選擇</h2><p class="sub" id="worldLabel">每5關進入新的世界！</p><div class="difficulty" id="diffBtns"><button data-diff="easy" class="selected">🌼 簡單</button><button data-diff="normal">⚡ 普通</button><button data-diff="hard">🔥 困難</button></div><div class="map" id="levelMap"></div><p class="note">完成關卡可解鎖下一關。進度保存在此瀏覽器。</p><div class="buttons"><button class="btn secondary" data-back>↩ 回首頁</button></div></div></section>
-<section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
+<section class="overlay" id="result"><div class="panel"><h2 id="resultTitle">挑戰結果</h2><div class="stars" id="resultStars">⭐⭐⭐</div><p class="statline" id="resultStats"></p><p id="resultDetail"></p><p id="recordNotice" class="note"></p><div class="buttons"><button class="btn green" id="nextLevel">下一關 ➜</button><button class="btn" id="retry">🔄 再玩一次</button><button class="btn secondary" id="resultLevels">🗺️ 關卡選擇</button></div></div></section>
 <section class="overlay" id="paused"><div class="panel"><h2>⏸ 遊戲暫停</h2><p>魔法星星槌準備好了嗎？</p><div class="buttons"><button class="btn green" id="resume">▶ 繼續遊戲</button><button class="btn secondary" id="quit">🏠 返回首頁</button></div></div></section>
 <section class="overlay tutorial-layer" id="tutorial" aria-label="新地鼠登場教學" aria-live="polite"><div class="tutorial-panel">
 <div class="tutorial-kicker" id="tutorialKicker">✨ 新朋友登場！</div><h2 id="tutorialTitle">認識新地鼠</h2>
@@ -79,7 +145,7 @@
 <div class="tutorial-actions"><button class="btn green" id="briefStart">▶ 我知道了，開始挑戰！</button><button class="btn secondary" id="briefBack">↩ 選擇關卡</button></div>
 <p class="tutorial-progress">⏰ 按下開始後才會倒數 60 秒</p>
 </div></section>
-</main><div class="footer">鼠除大作戰 · V4.6 每關目標提示版 · 八種地鼠・30關 · GitHub Pages</div>
+</main><div class="footer">鼠除大作戰 · V4.7 每關目標提示版 · 八種地鼠・30關 · GitHub Pages</div>
 <script>
 'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
@@ -166,6 +232,66 @@ function saveWallet(){try{localStorage.setItem('mole_v4_wallet',JSON.stringify(w
 function addCoins(amount){wallet.coins=(wallet.coins||0)+amount;saveWallet();updateHUD()}
 function updateHomeWallet(){const el=$('homeWallet');if(el)el.textContent=`🪙 ${wallet.coins||0} 金幣　🎀 ${wallet.gifts||0} 收藏禮物　🎁 已開 ${wallet.opened||0} 箱`}
 
+// V4.7: collectible gifts earned from existing treasure chests.
+const COLLECTION_CATALOG=[
+ {id:'berry',name:'草莓小帽',icon:'🍓',rarity:'common'},
+ {id:'clover',name:'幸運四葉草',icon:'🍀',rarity:'common'},
+ {id:'star',name:'星星徽章',icon:'🌟',rarity:'common'},
+ {id:'cookie',name:'甜心餅乾',icon:'🍪',rarity:'common'},
+ {id:'shell',name:'海盜貝殼',icon:'🐚',rarity:'common'},
+ {id:'snow',name:'冰晶紀念章',icon:'❄️',rarity:'common'},
+ {id:'gem',name:'魔法藍寶石',icon:'💎',rarity:'rare'},
+ {id:'moon',name:'月光護符',icon:'🌙',rarity:'rare'},
+ {id:'rainbow',name:'彩虹勳章',icon:'🌈',rarity:'rare'},
+ {id:'crown',name:'國王皇冠',icon:'👑',rarity:'rare'},
+ {id:'phoenix',name:'傳說鳳凰羽',icon:'🪶',rarity:'legendary'},
+ {id:'dragon',name:'星龍寶玉',icon:'🔮',rarity:'legendary'}
+];
+const RARITY_LABEL={common:'普通',rare:'稀有',legendary:'傳說'};
+let collectionFilter='all',collectionRevealTimer=null,collectionOpening=false;
+function ownedCollection(){if(!Array.isArray(wallet.collectionIds))wallet.collectionIds=[];return wallet.collectionIds}
+function renderCollection(){
+ const owned=ownedCollection(),grid=$('collectionGrid');grid.replaceChildren();
+ $('collectionCount').textContent=`已收集 ${owned.length} / ${COLLECTION_CATALOG.length}`;
+ $('collectionWallet').textContent=`🎁 可開啟 ${Math.max(0,wallet.gifts||0)} 份禮物`;
+ $('collectionProgress').style.width=(owned.length/COLLECTION_CATALOG.length*100)+'%';
+ $('collectionOpen').disabled=collectionOpening||(wallet.gifts||0)<=0;
+ document.querySelectorAll('#collectionTabs button').forEach(b=>b.classList.toggle('active',b.dataset.rarity===collectionFilter));
+ COLLECTION_CATALOG.filter(item=>collectionFilter==='all'||item.rarity===collectionFilter).forEach((item,i)=>{
+  const has=owned.includes(item.id),card=document.createElement('div');
+  card.className='collection-card'+(has?'':' locked');card.dataset.rarity=item.rarity;card.style.animationDelay=Math.min(0.24,i*.035)+'s';
+  const icon=document.createElement('div');icon.className='collection-icon';icon.textContent=has?item.icon:'❔';
+  const title=document.createElement('div');title.className='collection-name';title.textContent=has?item.name:'尚未獲得';
+  const tag=document.createElement('div');tag.className='collection-tag';tag.textContent=RARITY_LABEL[item.rarity];
+  card.append(icon,title,tag);grid.append(card);
+ });
+}
+function openCollection(){collectionFilter='all';renderCollection();setScreen('collection')}
+function pickCollection(){
+ const rarityRoll=Math.random(),rarity=rarityRoll<.73?'common':rarityRoll<.95?'rare':'legendary';
+ const pool=COLLECTION_CATALOG.filter(i=>i.rarity===rarity);
+ return pool[Math.floor(Math.random()*pool.length)];
+}
+function openCollectibleGift(){
+ if(collectionOpening||(wallet.gifts||0)<=0)return;
+ wallet.gifts--;collectionOpening=true;const gift=pickCollection(),owned=ownedCollection();
+ const duplicate=owned.includes(gift.id);
+ if(!duplicate)owned.push(gift.id);
+ else wallet.coins=(wallet.coins||0)+({common:15,rare:40,legendary:100}[gift.rarity]);
+ saveWallet();updateHomeWallet();updateHUD();
+ const panel=$('collectionReveal');panel.hidden=false;$('revealBox').hidden=false;$('revealItem').hidden=true;$('revealClose').hidden=true;
+ $('revealName').textContent='開啟神祕禮物…';$('revealRarity').textContent='';
+ if(collectionRevealTimer)clearTimeout(collectionRevealTimer);
+ collectionRevealTimer=setTimeout(()=>{
+  $('revealBox').hidden=true;$('revealItem').hidden=false;$('revealItem').textContent=gift.icon;
+  $('revealName').textContent=duplicate?`重複收藏：${gift.name}`:`獲得「${gift.name}」！`;
+  $('revealRarity').textContent=duplicate?`轉換成 ${ {common:15,rare:40,legendary:100}[gift.rarity] } 金幣`:`✦ ${RARITY_LABEL[gift.rarity]}收藏 ✦`;
+  $('revealClose').hidden=false;
+  try{beep('combo')}catch{}
+ },900);
+}
+function closeCollectionReveal(){if(collectionRevealTimer)clearTimeout(collectionRevealTimer);collectionRevealTimer=null;collectionOpening=false;$('collectionReveal').hidden=true;renderCollection()}
+
 // V4.2 persistent hammer purchases piggyback on the existing wallet.
 function hammerOwnership(){
  if(!Array.isArray(wallet.hammers))wallet.hammers=['star'];
@@ -213,7 +339,7 @@ function rewardChest(p){
  else if(v<.67){timeLeft+=5;note='時間 +5 秒！';}
  else if(v<.83){freezeTime=3;note='❄️ 地鼠冰凍 3 秒！';}
  else if(v<.97){doubleTime=10;note='⭐ 10 秒分數 ×2！';}
- else {wallet.gifts=(wallet.gifts||0)+1;note='🎀 稀有收藏禮物 +1！';}
+ else {wallet.gifts=(wallet.gifts||0)+1;note='🎀 收藏禮物 +1！到收藏室開啟！';}
  saveWallet();rewardFx.push({x:p.x,y:p.y-75,t:0,kind:'chest_open'});
  floating('🎁 '+note,p.x,p.y-100,'#fff3a1',28);showToast(note);particleBurst(p.x,p.y-65,'star',18);
  updateHomeWallet();
@@ -241,11 +367,33 @@ function ellipse(x,y,rx,ry,color){ctx.beginPath();ctx.ellipse(x,y,Math.max(.1,rx
 function star(x,y,r,color,angle=0){ctx.beginPath();for(let i=0;i<10;i++){let a=angle-Math.PI/2+i*Math.PI/5,rr=i%2?r*.48:r;let xx=x+rr*Math.cos(a),yy=y+rr*Math.sin(a);if(!i)ctx.moveTo(xx,yy);else ctx.lineTo(xx,yy)}ctx.closePath();ctx.fillStyle=color;ctx.fill()}
 function line(x1,y1,x2,y2,color,w){ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.stroke()}
 function label(s,x,y,size=24,color='white',outline='#86512b'){ctx.font=`1000 ${size}px 'Trebuchet MS','Microsoft JhengHei',sans-serif`;ctx.textAlign='center';ctx.lineJoin='round';ctx.lineWidth=Math.max(3,size/5);ctx.strokeStyle=outline;ctx.strokeText(s,x,y);ctx.fillStyle=color;ctx.fillText(s,x,y)}
-function setScreen(id){['home','levels','result','paused','shop','tutorial','missionBrief'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing'}
+
+// V4.8: Local player profile and browser-only scoreboard.
+const PROFILE_KEY='mole_v48_player';
+const LEADERBOARD_KEY='mole_v48_local_leaderboard';
+let playerName='小玩家',rankMode='level';
+function cleanPlayerName(s){return String(s||'').replace(/[<>\\\"'`]/g,'').replace(/\s+/g,' ').trim().slice(0,12)}
+function initPlayer(){try{playerName=cleanPlayerName(localStorage.getItem(PROFILE_KEY))||'小玩家'}catch{playerName='小玩家'}$('playerName').value=playerName}
+function savePlayer(showMessage=true){let name=cleanPlayerName($('playerName').value);if(!name){showToast('請輸入玩家姓名！');$('playerName').focus();return false}playerName=name;$('playerName').value=name;try{localStorage.setItem(PROFILE_KEY,name)}catch{};if(showMessage)showToast('👑 已儲存玩家姓名：'+name);return true}
+function getLeaderboard(){try{const v=JSON.parse(localStorage.getItem(LEADERBOARD_KEY)||'[]');return Array.isArray(v)?v.filter(x=>x&&typeof x.score==='number'):[]}catch{return []}}
+function saveLeaderboard(entries){try{localStorage.setItem(LEADERBOARD_KEY,JSON.stringify(entries.slice(0,200)))}catch{}}
+function recordLeaderboard(achieved){
+ const records=getLeaderboard(),entry={name:playerName,mode,level:mode==='endless'?0:level,difficulty,score:Math.max(0,Math.round(score)),combo:bestCombo,achieved:!!achieved,at:new Date().toISOString()};
+ // Keep each player's personal best by mode, difficulty, and challenge level.
+ const key=x=>[x.name,x.mode,x.difficulty,x.mode==='endless'?'infinity':x.level].join('|');
+ const old=records.findIndex(x=>key(x)===key(entry));
+ if(old===-1){records.push(entry)}else if(entry.score>records[old].score){records[old]=entry}
+ const best=old<0||entry.score>=(records.find(x=>key(x)===key(entry))?.score||0);
+ saveLeaderboard(records);return best;
+}
+function renderLeaderboard(){const records=getLeaderboard().filter(x=>x.mode===rankMode);records.sort((a,b)=>b.score-a.score||b.level-a.level||String(a.at).localeCompare(String(b.at)));const grid=$('rankRows');grid.replaceChildren();$('rankEmpty').hidden=records.length>0;$('rankCurrent').textContent='👑 目前玩家：'+playerName;document.querySelectorAll('[data-rank-mode]').forEach(b=>b.classList.toggle('active',b.dataset.rankMode===rankMode));records.slice(0,30).forEach((r,i)=>{const tr=document.createElement('tr');if(r.name===playerName)tr.className='me';const fields=[i<3?['🥇','🥈','🥉'][i]:String(i+1),r.name,(r.mode==='endless'?'無盡挑戰':`第${r.level}關`)+` · ${{easy:'簡單',normal:'普通',hard:'困難'}[r.difficulty]||'簡單'}`,String(r.score)];fields.forEach(t=>{let cell=document.createElement('td');cell.textContent=t;tr.append(cell)});grid.append(tr)})}
+function openLeaderboard(){renderLeaderboard();setScreen('leaderboard')}
+
+function setScreen(id){['home','levels','result','paused','shop','collection','tutorial','missionBrief','leaderboard'].forEach(v=>$(v).classList.toggle('show',v===id));$('hud').classList.toggle('show',!id||id==='paused');phase=id||'playing'}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>$('toast').classList.remove('show'),1450)}
 function setupMap(){const map=$('levelMap');map.innerHTML='';for(let i=1;i<=30;i++){let b=document.createElement('button'),locked=i>progress.unlocked,best=progress.stars[i]||0;b.innerHTML=(locked?'🔒':i)+`<small>${locked?'未解鎖':'★'.repeat(best)+'☆'.repeat(3-best)}</small>`;b.className=(locked?'locked ':'')+(i===progress.unlocked?'current':'');b.disabled=locked;b.onclick=()=>start(i,'level');map.append(b)}$('worldLabel').textContent=`目前解鎖第 ${progress.unlocked} 關｜每5關更換背景`}
 function openLevels(){setupMap();setScreen('levels')}
-// V4.6 — Distinct stage objectives across 30 levels, with harder targets on later worlds.
+// V4.7 — Distinct stage objectives across 30 levels, with harder targets on later worlds.
 // The difficulty selector changes BOTH the goal and Boss HP, not just mole speed.
 const LEVEL_OBJECTIVES=[
  ['score',15],['score',22],['gold',2],['score',30],['combo',5],
@@ -317,7 +465,7 @@ function start(n,m='level'){
  if(tutorialQueue.length){tutorialPending={n,m};showNextTutorial()}
  else showMissionBrief(n,m);
 }
-// V4.6: Every attempt, including retry and next stage, is preceded by an accurate mission card.
+// V4.7: Every attempt, including retry and next stage, is preceded by an accurate mission card.
 let missionPending=null;
 function showMissionBrief(n,m='level'){
  missionPending={n,m};
@@ -373,7 +521,7 @@ function hitAt(x,y){
    if(dx*dx+dy*dy<1){target=m;break;}
  }
  if(!target){combo=0;misses++;floating('MISS',x,y,'#bcdfff',26);beep('miss');haptic(8);updateHUD();return;}
- // V4.6 Boss: keep the same mole alive until every HP is depleted.
+ // V4.7 Boss: keep the same mole alive until every HP is depleted.
  if(target.type==='boss'){
    const p=holes[target.i];
    target.hp=Math.max(0,target.hp-1);
@@ -431,7 +579,7 @@ function hitAt(x,y){
  }
  updateHUD();
 }
-function finish(){if(phase!=='playing')return;const achieved=mission.type==='endless'||missionValue()>=goal;let ratio=mission.type==='endless'?1:missionValue()/Math.max(1,goal);starsEarned=achieved?ratio>=1.7?3:ratio>=1.25?2:1:0;if(mode==='level'&&achieved){progress.unlocked=Math.max(progress.unlocked,Math.min(30,level+1));progress.stars[level]=Math.max(progress.stars[level]||0,starsEarned)}progress.best=Math.max(progress.best,score);save();$('resultTitle').textContent=mode==='endless'?'♾️ 無盡結束':achieved?'🎉 挑戰成功！':'再接再厲！';$('resultStars').textContent=mode==='endless'?'🏆':'⭐'.repeat(starsEarned)+'☆'.repeat(3-starsEarned);$('resultStats').textContent=`分數 ${score} ｜ 最大連擊 ${bestCombo} ｜ 擊中 ${hits} ｜ 🪙${wallet.coins||0}`;$('resultDetail').textContent=mode==='endless'?`個人最高分：${progress.best}`:`第 ${level} 關｜${mission.desc}：${missionValue()}/${goal}`;$('nextLevel').style.display=mode==='level'&&achieved&&level<30?'inline-block':'none';setScreen('result');beep(achieved?'combo':'miss')}
+function finish(){if(phase!=='playing')return;const achieved=mission.type==='endless'||missionValue()>=goal;let ratio=mission.type==='endless'?1:missionValue()/Math.max(1,goal);starsEarned=achieved?ratio>=1.7?3:ratio>=1.25?2:1:0;if(mode==='level'&&achieved){progress.unlocked=Math.max(progress.unlocked,Math.min(30,level+1));progress.stars[level]=Math.max(progress.stars[level]||0,starsEarned)}progress.best=Math.max(progress.best,score);save();const wasRecord=recordLeaderboard(achieved);$('recordNotice').textContent=wasRecord?'🏆 成績已更新至本機排行榜！':'🏆 本次成績已計入個人紀錄';$('resultTitle').textContent=mode==='endless'?'♾️ 無盡結束':achieved?'🎉 挑戰成功！':'再接再厲！';$('resultStars').textContent=mode==='endless'?'🏆':'⭐'.repeat(starsEarned)+'☆'.repeat(3-starsEarned);$('resultStats').textContent=`分數 ${score} ｜ 最大連擊 ${bestCombo} ｜ 擊中 ${hits} ｜ 🪙${wallet.coins||0}`;$('resultDetail').textContent=mode==='endless'?`個人最高分：${progress.best}`:`第 ${level} 關｜${mission.desc}：${missionValue()}/${goal}`;$('nextLevel').style.display=mode==='level'&&achieved&&level<30?'inline-block':'none';setScreen('result');beep(achieved?'combo':'miss')}
 function update(dt){
  if(phase!=='playing')return;
  elapsed+=dt;timeLeft-=dt;feverTime=Math.max(0,feverTime-dt);
@@ -694,7 +842,7 @@ function drawBossHp(m,p){
 function render(){ctx.save();if(shake>0)ctx.translate(rnd(-shake,shake),rnd(-shake,shake));bg();for(let i=0;i<holes.length;i++){drawHole(holes[i]);let m=active.find(m=>m.i===i);if(m)mole(m);frontHole(holes[i]);if(m&&m.type==='boss'&&m.stage!=='hit')drawBossHp(m,holes[i])}drawV4Overlays();for(let p of particles){ctx.globalAlpha=clamp(p.life/.5,0,1);if(p.shape==='star')star(p.x,p.y,p.size,p.color,elapsed*4);else ellipse(p.x,p.y,p.size*.58,p.size*.58,p.color)}ctx.globalAlpha=1;for(let t of texts){ctx.globalAlpha=clamp(t.life,0,1);label(t.s,t.x,t.y,t.size*t.life**.12,t.color)}ctx.globalAlpha=1;hammerDraw();ctx.restore();if(phase==='home'){label('✦ 魔法森林探險 ✦',480,190,32,'#fff1b2','#925e3c')}}
 function frame(ts){if(!last)last=ts;let dt=Math.min(.05,(ts-last)/1000);last=ts;update(dt);render();requestAnimationFrame(frame)}
 canvas.addEventListener('pointerdown',e=>{e.preventDefault();let rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;hitAt(x,y)});canvas.addEventListener('contextmenu',e=>e.preventDefault());
-updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
+initPlayer();$('homeStart').onclick=()=>{if(savePlayer(false))openLevels()};$('savePlayerName').onclick=()=>savePlayer();$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter'){savePlayer();$('playerName').blur()}});$('openLeaderboard').onclick=()=>{savePlayer(false);openLeaderboard()};$('rankBack').onclick=()=>setScreen('home');document.querySelectorAll('[data-rank-mode]').forEach(b=>b.onclick=()=>{rankMode=b.dataset.rankMode;renderLeaderboard()});updateHomeWallet();$('openGuide').onclick=()=>{endTutorialAnimation();tutorialQueue=Object.keys(INTRO_LEVELS).filter(t=>INTRO_LEVELS[t]<=progress.unlocked);tutorialPending=null;showNextTutorial()};$('tutorialNext').onclick=showNextTutorial;$('tutorialReplay').onclick=animateTutorial;$('briefStart').onclick=()=>{if(!missionPending)return;const req=missionPending;missionPending=null;beginRound(req.n,req.m)};$('briefBack').onclick=()=>{const req=missionPending;missionPending=null;if(req&&req.m==='endless')setScreen('home');else openLevels()};$('openCollection').onclick=openCollection;$('collectionBack').onclick=()=>setScreen('home');$('collectionOpen').onclick=openCollectibleGift;$('revealClose').onclick=closeCollectionReveal;document.querySelectorAll('#collectionTabs button').forEach(b=>b.onclick=()=>{collectionFilter=b.dataset.rarity;renderCollection()});$('openShop').onclick=openShop;$('shopBack').onclick=()=>setScreen('home');$('chooseLevel').onclick=openLevels;$('resultLevels').onclick=openLevels;$('endless').onclick=()=>start(1,'endless');$('retry').onclick=()=>start(level,mode);$('nextLevel').onclick=()=>start(Math.min(30,level+1),'level');$('pause').onclick=()=>setScreen('paused');$('resume').onclick=()=>setScreen(null);$('quit').onclick=()=>setScreen('home');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>setScreen('home'));$('audioBtn').onclick=()=>{soundOn=!soundOn;$('audioBtn').textContent=soundOn?'🔊 音效開啟':'🔇 音效關閉'};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{difficulty=b.dataset.diff;document.querySelectorAll('[data-diff]').forEach(q=>q.classList.toggle('selected',q===b))});document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase==='playing')setScreen('paused')});
 requestAnimationFrame(frame);
 </script>
 </body>
